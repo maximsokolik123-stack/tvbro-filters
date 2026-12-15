@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: TV Bro combined (uBO default lists)
-! Last modified: Mon, 14 Dec 2026 13:42:46 UTC
+! Last modified: Tue, 15 Dec 2026 01:19:16 UTC
 ! Expires: 1 day
 ! Homepage: https://github.com/YOUR_USERNAME/tvbro-filters
 ! ---------- uBlock filters - Ads ----------
@@ -7530,7 +7530,7 @@ dotesports.com,epicstream.com,fallbrook247.com,feral-heart.com,gamesgames.com,ga
 audizine.com,blackenterprise.com,cwtv.com,magesy.*,pastes.io##+js(acs, document.createElement, admiral)
 pc-builds.com,today.com,videogamer.com,wrestlinginc.com##+js(set, admiral, noopFunc)
 pcbolsa.com##^script:has-text(/"v4ac1eiZr0"|""\)\.split\(","\)\[4\]|(\.localStorage\)|JSON\.parse\(\w)\.getItem\("|["']_aQS0\w+["']/)
-11alive.com,15min.lt,247sports.com,abc17news.com,addictinggames.com,agrodigital.com,aliontherunblog.com,allaboutthetea.com,allmovie.com,allmusic.com,allthingsthrifty.com,amessagewithabottle.com,arstechnica.com,audiomack.com,awkward.com,barcablaugranes.com,barnsleychronicle.com,bethcakes.com,betweenenglandandiowa.com,blazersedge.com,blogher.com,blu-ray.com,bluegraygal.com,boredpanda.com,briefeguru.de,brobible.com,cagesideseats.com,cbsnews.com,cbssports.com,celiacandthebeast.com,chaptercheats.com,cheatsheet.com,clickondetroit.com,crooksandliars.com,dailydot.com,dailykos.com,dailyvoice.com,danslescoulisses.com,databazeknih.cz,decider.com,didyouknowfacts.com,dpreview.com,egoallstars.com,eldiariony.com,fark.com,femestella.com,flickr.com,fmradiofree.com,forums.hfboards.com,free-power-point-templates.com,freeconvert.com,frogsandsnailsandpuppydogtail.com,funtasticlife.com,futbin.com,fwmadebycarli.com,golfdigest.com,grunge.com,gulflive.com,homeglowdesign.com,honeygirlsworld.com,ibtimes.co.in,imgur.com,intouchweekly.com,iphoneincanada.ca,jasminemaria.com,kion546.com,last.fm,lettyskitchen.com,lifeandstylemag.com,lifeinleggings.com,lizzieinlace.com,localnews8.com,lonestarlive.com,macwelt.de,madeeveryday.com,maidenhead-advertiser.co.uk,mardomreport.net,melangery.com,miamiherald.com,mmamania.com,mostlymorgan.com,motherwellmag.com,musicfeeds.com.au,naszemiasto.pl,nationalpost.com,nationalreview.com,nbcsports.com,news.com.au,ninersnation.com,nordot.app,nothingbutnewcastle.com,nsjonline.com,nydailynews.com,nypost.com,observer.com,ontvtonight.com,pagesix.com,patheos.com,pauladeen.com,pcbolsa.com,pep.ph,phillyvoice.com,premierguitar.com,puckermom.com,pwinsider.com,reelmama.com,rlfans.com,royalmailchat.co.uk,sandrarose.com,sbnation.com,sheknows.com,sidereel.com,smartworld.it,sneakernews.com,soldionline.it,sport-fm.gr,sportsgamblingpodcast.com,spotofteadesigns.com,ssnewstelegram.com,stacysrandomthoughts.com,stylecaster.com,tablelifeblog.com,tastingtable.com,techcrunch.com,thecelticblog.com,thedailymeal.com,theflowspace.com,themarysue.com,thenerdstash.com,thenerdyme.com,theprudentgarden.com,tiermaker.com,timesofisrael.com,tiscali.cz,tokfm.pl,torontosun.com,usmagazine.com,wallup.net,wannacomewith.com,wcnc.com,weather.com,wimp.com,windsorexpress.co.uk,woojr.com,worldoftravelswithkids.com,worldstar.com,worldstarhiphop.com,worldsurfleague.com,wyborkierowcow.pl,yourcountdown.to##+js(rmnt, script, `/"v4ac1eiZr0"|""\)\.split\(","\)\[4\]|(\.localStorage\)|JSON\.parse\(\w)\.getItem\("|["']_aQS0\w+["']|decodeURI\(decodeURI\("|<a href="https:\/\/getad%|"cmp\.updated"/`)
+11alive.com,15min.lt,247sports.com,abc17news.com,addictinggames.com,agrodigital.com,aliontherunblog.com,allaboutthetea.com,allmovie.com,allmusic.com,allthingsthrifty.com,amessagewithabottle.com,arstechnica.com,audiomack.com,awkward.com,barcablaugranes.com,barnsleychronicle.com,bethcakes.com,betweenenglandandiowa.com,blazersedge.com,blogher.com,blu-ray.com,bluegraygal.com,boredpanda.com,briefeguru.de,brobible.com,cagesideseats.com,cbsnews.com,cbssports.com,celiacandthebeast.com,chaptercheats.com,cheatsheet.com,clickondetroit.com,crooksandliars.com,dailydot.com,dailykos.com,dailyvoice.com,danslescoulisses.com,databazeknih.cz,decider.com,didyouknowfacts.com,dpreview.com,egoallstars.com,eldiariony.com,fark.com,femestella.com,flickr.com,fmradiofree.com,forums.hfboards.com,free-power-point-templates.com,freeconvert.com,frogsandsnailsandpuppydogtail.com,funtasticlife.com,futbin.com,fwmadebycarli.com,goldcoastbulletin.com.au,golfdigest.com,grunge.com,gulflive.com,homeglowdesign.com,honeygirlsworld.com,ibtimes.co.in,imgur.com,intouchweekly.com,iphoneincanada.ca,jasminemaria.com,kion546.com,last.fm,lettyskitchen.com,lifeandstylemag.com,lifeinleggings.com,lizzieinlace.com,localnews8.com,lonestarlive.com,macwelt.de,madeeveryday.com,maidenhead-advertiser.co.uk,mardomreport.net,melangery.com,miamiherald.com,mmamania.com,mostlymorgan.com,motherwellmag.com,musicfeeds.com.au,naszemiasto.pl,nationalpost.com,nationalreview.com,nbcsports.com,news.com.au,ninersnation.com,nordot.app,nothingbutnewcastle.com,nsjonline.com,nydailynews.com,nypost.com,observer.com,ontvtonight.com,pagesix.com,patheos.com,pauladeen.com,pcbolsa.com,pep.ph,phillyvoice.com,premierguitar.com,puckermom.com,pwinsider.com,reelmama.com,rlfans.com,royalmailchat.co.uk,sandrarose.com,sbnation.com,sheknows.com,sidereel.com,smartworld.it,sneakernews.com,soldionline.it,sport-fm.gr,sportsgamblingpodcast.com,spotofteadesigns.com,ssnewstelegram.com,stacysrandomthoughts.com,stylecaster.com,tablelifeblog.com,tastingtable.com,techcrunch.com,thecelticblog.com,thedailymeal.com,theflowspace.com,themarysue.com,thenerdstash.com,thenerdyme.com,theprudentgarden.com,tiermaker.com,timesofisrael.com,tiscali.cz,tokfm.pl,torontosun.com,usmagazine.com,wallup.net,wannacomewith.com,wcnc.com,weather.com,wimp.com,windsorexpress.co.uk,woojr.com,worldoftravelswithkids.com,worldstar.com,worldstarhiphop.com,worldsurfleague.com,wyborkierowcow.pl,yourcountdown.to##+js(rmnt, script, `/"v4ac1eiZr0"|""\)\.split\(","\)\[4\]|(\.localStorage\)|JSON\.parse\(\w)\.getItem\("|["']_aQS0\w+["']|decodeURI\(decodeURI\("|<a href="https:\/\/getad%|"cmp\.updated"/`)
 futbin.com##.ad-container
 followfollow.com,sporcle.com,tapology.com,wsj.com##+js(rmnt, script, admiral, excludes, '/,\\"|self\.__next|pageProps/')
 foxbusiness.com,foxnews.com,huskermax.com,iphoneincanada.ca,kiiitv.com,premierguitar.com,techcrunch.com##+js(rmnt, script, adblockerDisabled, excludes, '/,\\"|self\.__next|pageProps/')
@@ -7751,6 +7751,7 @@ bikerumor.com,explorersweb.com,gearjunkie.com,irunfar.com,packhacker.com,switchb
 ||html-load.com^$script,xhr,domain=autotrader.pl|avanti24.pl|chillizet.pl|coworkingczerska.pl|czterykaty.pl|edziecko.pl|g.pl|gazeta.pl|haps.pl|komunikaty.pl|magazyn-kuchnia.pl|meloradio.pl|moto.pl|planeta.pl|plotek.pl|publio.pl|radiopogoda.pl|radiozet.pl|sciagnij.pl|sport.pl|tokfm.pl|tuba.pl|wyborcza.biz|wyborcza.pl|wysokieobcasy.pl|zakupy-czterykaty.pl
 autotrader.pl,avanti24.pl,chillizet.pl,coworkingczerska.pl,czterykaty.pl,edziecko.pl,g.pl,gazeta.pl,haps.pl,komunikaty.pl,magazyn-kuchnia.pl,meloradio.pl,moto.pl,planeta.pl,plotek.pl,publio.pl,radiopogoda.pl,radiozet.pl,sciagnij.pl,sport.pl,tokfm.pl,tuba.pl,wyborcza.biz,wyborcza.pl,wysokieobcasy.pl,zakupy-czterykaty.pl##+js(trusted-replace-argument, Element.prototype.setAttribute, 1, , condition, '/error-report|new Promise|;await new|:\[?window|&&window,|void 0\]|location\.href|void 0\|\|window|,window,|void 0,window|,window\]|\)\.join\(String\.fromCharCode|adShieldError/')
 autotrader.pl,avanti24.pl,chillizet.pl,coworkingczerska.pl,czterykaty.pl,edziecko.pl,g.pl,gazeta.pl,haps.pl,komunikaty.pl,magazyn-kuchnia.pl,meloradio.pl,moto.pl,planeta.pl,plotek.pl,publio.pl,radiopogoda.pl,radiozet.pl,sciagnij.pl,sport.pl,tokfm.pl,tuba.pl,wyborcza.biz,wyborcza.pl,wysokieobcasy.pl,zakupy-czterykaty.pl##+js(ra, onerror, script[id][onerror], asap, quitAfter, 10)
+||html-load.com^$script,xhr,domain=express.co.uk
 birminghammail.co.uk,business-live.co.uk,cambridge-news.co.uk,chroniclelive.co.uk,cornwalllive.com,dailypost.co.uk,dailystar.co.uk,derbytelegraph.co.uk,devonlive.com,edinburghlive.co.uk,essexlive.news,examinerlive.co.uk,gazettelive.co.uk,getsurrey.co.uk,glasgowlive.co.uk,grimsbytelegraph.co.uk,irishstar.com,kentlive.news,leeds-live.co.uk,leicestermercury.co.uk,liverpoolecho.co.uk,manchestereveningnews.co.uk,mirror.co.uk,mylondon.news,ok.co.uk,plymouthherald.co.uk,rsvplive.ie,scottishdailyexpress.co.uk,somersetlive.co.uk,stokesentinel.co.uk,themirror.com,walesonline.co.uk##+js(rmnt, script, nowprocket, excludes, self.__next)
 afropunk.com,beautycon.com,essence.com,essencestudios.com,naturallycurly.com,refinery29.com##+js(rmnt, script, adshield)
 ||html-load.com^$script,xhr,domain=artforum.com|artnews.com|atxtv.co|bgr.com|billboard.com|deadline.com|dickclark.com|footwearnews.com|goldderby.com|hollywoodreporter.com|indiewire.com|la3c.com|luminatedata.com|robbreport.com|rollingstone.com|shemedia.com|sourcingjournal.com|sportico.com|spy.com|sxsw.com|tvline.com|variety.com|vibe.com|wwd.com
@@ -7799,8 +7800,8 @@ automobile-catalog.com,baseballchannel.jp,forum.mobilism.me,freeairpump.com,gbat
 divinedaolibrary.com,jaysbrickblog.com,mp1st.com,oricon.co.jp,uranai.nosv.org,yakkun.com##+js(rmnt, script, html-load.com)
 oricon.co.jp##+js(rmnt, script, /\(async\(\)=>\{try\{(const|var)/)
 chloeting.com##+js(prevent-innerHTML, script, html-load.com)
-9gag.com,adrenaline.com.br,and-more.co,animalia.bio,astro-seek.com,augustacrime.com,autofrage.net,automobile-catalog.com,bab.la,babla.*,base64decode.org,boardingarea.com,buchstaben.com,businessua.com,calculatorsoup.com,canuckaudiomart.com,chamsko.pl,chloeting.com,collinsdictionary.com,computerfrage.net,convertcase.net,costcoinsider.com,crosswordsolver.com,culturequizz.com,daily.co.jp,daveockop.com,dict.cc,dictionary.cambridge.org,dictionnaire.lerobert.com,dnevnik.hr,doviz.com,egitim.net.tr,elnacional.cat,eponuda.com,euronews.com,exceljet.net,fandom.com,finanzfrage.net,football-ukraine.com,fossbytes.com,freemcserver.net,game8.jp,gamebanana.com,gamewith.jp,gerbeaud.com,gesundheitsfrage.net,gezondnu.nl,girlschannel.net,glianec.com,greenwichmeantime.com,gutefrage.net,happyinshape.com,hb-nippon.com,helpdeskgeek.com,higherorlowergame.com,hk01.com,hna.de,hochi.news,hollywoodlife.com,houseandgarden.co,index.hr,infinityfree.com,inverse.com,itavisen.no,km77.com,kreuzwortraetsel.de,kurashiru.com,latlong.net,ldoceonline.com,leckerschmecker.me,lejdd.fr,lettersolver.com,liveandletsfly.com,livescience.com,looopings.nl,lootlemon.com,mamastar.jp,merinfo.se,moin.de,motorbikecatalog.com,motorradfrage.net,motscroises.fr,mrexcel.com,myinstants.com,namemc.com,natalie.mu,nemzetisport.hu,neoseeker.com,netflixlife.com,newatlas.com,nextchessmove.com,nikkansports.com,nouvelobs.com,oeffnungszeitenbuch.de,omnicalculator.com,onlineradiobox.com,onemileatatime.com,optionsprofitcalculator.com,oraridiapertura24.it,oricon.co.jp,oxfordlearnersdictionaries.com,pakkotoisto.com,perezhilton.com,picrew.me,pinterpoin.com,pons.com,popdaily.com.tw,reisefrage.net,reverso.net,rotowire.com,saita-puls.com,satkurier.pl,scribd.com,singjupost.com,skinmc.net,slideshare.net,sms24.me,songfacts.com,sourceforge.net,sportlerfrage.net,the-crossword-solver.com,thefirearmblog.com,thelayoff.com,thetorquereport.com,thetruthaboutcars.com,thingiverse.com,timeful.app,torontosun.com,toyokeizai.net,travelingformiles.com,trilltrill.jp,tunebat.com,tvtv.ca,tvtv.us,ukaudiomart.com,upgradedhome.com,urbandictionary.com,urldecoder.org,usaudiomart.com,watchdocumentaries.com,weatherzone.com.au,welt.de,willyweather.*,winfuture.de,winteriscoming.net,word-grabber.com,wordfinderx.com,wordshake.com,worldjournal.com,woxikon.de,wykop.pl,zekamashi.net##+js(trusted-replace-argument, Element.prototype.setAttribute, 1, , condition, '/error-report|new Promise|;await new|:\[?window|&&window,|void 0\]|location\.href|void 0\|\|window|,window,|void 0,window|,window\]|\)\.join\(String\.fromCharCode|adShieldError/')
-9gag.com,akinator.com,aternos.org,automobile-catalog.com,base64decode.org,calculatorsoup.com,chamsko.pl,culturequizz.com,dictionary.cambridge.org,eponuda.com,euronews.com,fandom.com,gamebanana.com,getnews.jp,hb-nippon.com,index.hr,infinitybuilds.gg,latlong.net,mamastar.jp,motorbikecatalog.com,myinstants.com,nlab.itmedia.co.jp,okuyami-information.com,optionsprofitcalculator.com,oxfordlearnersdictionaries.com,reverso.net,satkurier.pl,scribd.com,sms24.me,urldecoder.org,welt.de,worldjournal.com,wykop.pl##+js(ra, onerror, script[id][onerror], asap, quitAfter, 10)
+9gag.com,adrenaline.com.br,and-more.co,animalia.bio,astro-seek.com,augustacrime.com,autofrage.net,automobile-catalog.com,bab.la,babla.*,base64decode.org,boardingarea.com,buchstaben.com,businessua.com,calculatorsoup.com,canuckaudiomart.com,chamsko.pl,chloeting.com,collinsdictionary.com,computerfrage.net,convertcase.net,costcoinsider.com,crosswordsolver.com,culturequizz.com,daily.co.jp,daveockop.com,dict.cc,dictionary.cambridge.org,dictionnaire.lerobert.com,dnevnik.hr,doviz.com,egitim.net.tr,elnacional.cat,eponuda.com,euronews.com,exceljet.net,express.co.uk,fandom.com,finanzfrage.net,football-ukraine.com,fossbytes.com,freemcserver.net,game8.jp,gamebanana.com,gamewith.jp,gerbeaud.com,gesundheitsfrage.net,gezondnu.nl,girlschannel.net,glianec.com,greenwichmeantime.com,gutefrage.net,happyinshape.com,hb-nippon.com,helpdeskgeek.com,higherorlowergame.com,hk01.com,hna.de,hochi.news,hollywoodlife.com,houseandgarden.co,index.hr,infinityfree.com,inverse.com,itavisen.no,km77.com,kreuzwortraetsel.de,kurashiru.com,latlong.net,ldoceonline.com,leckerschmecker.me,lejdd.fr,lettersolver.com,liveandletsfly.com,livescience.com,looopings.nl,lootlemon.com,mamastar.jp,merinfo.se,moin.de,motorbikecatalog.com,motorradfrage.net,motscroises.fr,mrexcel.com,myinstants.com,namemc.com,natalie.mu,nemzetisport.hu,neoseeker.com,netflixlife.com,newatlas.com,nextchessmove.com,nikkansports.com,nouvelobs.com,oeffnungszeitenbuch.de,omnicalculator.com,onlineradiobox.com,onemileatatime.com,optionsprofitcalculator.com,oraridiapertura24.it,oricon.co.jp,oxfordlearnersdictionaries.com,pakkotoisto.com,perezhilton.com,picrew.me,pinterpoin.com,pons.com,popdaily.com.tw,reisefrage.net,reverso.net,rotowire.com,saita-puls.com,satkurier.pl,scribd.com,singjupost.com,skinmc.net,slideshare.net,sms24.me,songfacts.com,sourceforge.net,sportlerfrage.net,the-crossword-solver.com,thefirearmblog.com,thelayoff.com,thetorquereport.com,thetruthaboutcars.com,thingiverse.com,timeful.app,torontosun.com,toyokeizai.net,travelingformiles.com,trilltrill.jp,tunebat.com,tvtv.ca,tvtv.us,ukaudiomart.com,upgradedhome.com,urbandictionary.com,urldecoder.org,usaudiomart.com,watchdocumentaries.com,weatherzone.com.au,welt.de,willyweather.*,winfuture.de,winteriscoming.net,word-grabber.com,wordfinderx.com,wordshake.com,worldjournal.com,woxikon.de,wykop.pl,zekamashi.net##+js(trusted-replace-argument, Element.prototype.setAttribute, 1, , condition, '/error-report|new Promise|;await new|:\[?window|&&window,|void 0\]|location\.href|void 0\|\|window|,window,|void 0,window|,window\]|\)\.join\(String\.fromCharCode|adShieldError/')
+9gag.com,akinator.com,aternos.org,automobile-catalog.com,base64decode.org,calculatorsoup.com,chamsko.pl,culturequizz.com,dictionary.cambridge.org,eponuda.com,euronews.com,express.co.uk,fandom.com,gamebanana.com,getnews.jp,hb-nippon.com,index.hr,infinitybuilds.gg,latlong.net,mamastar.jp,motorbikecatalog.com,myinstants.com,nlab.itmedia.co.jp,okuyami-information.com,optionsprofitcalculator.com,oxfordlearnersdictionaries.com,reverso.net,satkurier.pl,scribd.com,sms24.me,urldecoder.org,welt.de,worldjournal.com,wykop.pl##+js(ra, onerror, script[id][onerror], asap, quitAfter, 10)
 akinator.com##+js(set, __cfRLUnblockHandlers, true)
 akinator.com##+js(rpnt, script, let sid;, 'window.animation=window.animation||lottie.loadAnimation({container:document.getElementById("question-label"),renderer:"svg",loop:!0,autoplay:!1,path:"\/assets\/animationsLottielab\/gameDots.json"});let sid;')
 huffpost.com##+js(set, disableAdShield, true)
@@ -7827,7 +7828,7 @@ bleepingcomputer.com,pravda.com.ua##^script:has-text(Ad-Shield)
 ap7am.com,cinema.com.my,dolldivine.com,giornalone.it,iplocation.net,jutarnji.hr,kompasiana.com,mediaindonesia.com,niice-woker.com,pep.ph,slobodnadalmacija.hr,upmedia.mg##^script:has-text(adrecover.com)
 wetter.com##^script:has-text(/wcomAdBlock|error-report\.com/)
 neowin.net,newatlas.com,nextchessmove.com,razzball.com##^script:has-text(head.appendChild.bind)
-9gag.com,1000rr.net,adrenaline.com.br,akinator.com,and-more.co,animalia.bio,astro-seek.com,aternos.org,augustacrime.com,automobile-catalog.com,az-online.de,bab.la,babla.*,base64decode.org,boardingarea.com,buchstaben.com,calculatorsoup.com,canuckaudiomart.com,carsized.com,chamsko.pl,collinsdictionary.com,crosswordsolver.com,culturequizz.com,daveockop.com,dict.cc,dictionary.cambridge.org,dictionnaire.lerobert.com,divinedaolibrary.com,doviz.com,egitim.net.tr,eponuda.com,euronews.com,exceljet.net,fandom.com,fossbytes.com,fr.de,freemcserver.net,game8.jp,gamewith.jp,gerbeaud.com,gezondnu.nl,girlschannel.net,happyinshape.com,hb-nippon.com,helpdeskgeek.com,hersfelder-zeitung.de,higherorlowergame.com,hna.de,hochi.news,hollywoodlife.com,houseandgarden.co,index.hr,infinitybuilds.gg,itavisen.no,izurvive.com,km77.com,kprofiles.com,kreuzwortraetsel.de,latlong.net,ldoceonline.com,lejdd.fr,livescience.com,looopings.nl,lootlemon.com,mamastar.jp,merinfo.se,merkur.de,minecraftskins.com,motorbikecatalog.com,motscroises.fr,mrexcel.com,murlok.io,myinstants.com,namemc.com,nemzetisport.hu,neopets.com,neoseeker.com,neowin.net,newatlas.com,nextchessmove.com,nikkansports.com,oeffnungszeitenbuch.de,onemileatatime.com,onlineradiobox.com,optionsprofitcalculator.com,oraridiapertura24.it,oxfordlearnersdictionaries.com,pakkotoisto.com,perezhilton.com,pinterpoin.com,pons.com,ppatour.com,razzball.com,relogioonline.com.br,reneweconomy.com.au,reverso.net,rotowire.com,saita-puls.com,satkurier.pl,scribd.com,sinemalar.com,skinmc.net,slate.com,slideshare.net,sms24.me,songfacts.com,the-crossword-solver.com,thelayoff.com,thetorquereport.com,thingiverse.com,timeful.app,torontosun.com,toyokeizai.net,travelingformiles.com,trilltrill.jp,tunebat.com,tvtv.ca,tvtv.us,ukaudiomart.com,urbandictionary.com,urldecoder.org,usaudiomart.com,vclock.com,watchdocumentaries.com,welt.de,willyweather.*,word-grabber.com,wordshake.com,wort-suchen.de,wykop.pl##^script[data-cfasync="false"][nowprocket]
+9gag.com,1000rr.net,adrenaline.com.br,akinator.com,and-more.co,animalia.bio,astro-seek.com,aternos.org,augustacrime.com,automobile-catalog.com,az-online.de,bab.la,babla.*,base64decode.org,boardingarea.com,buchstaben.com,calculatorsoup.com,canuckaudiomart.com,carsized.com,chamsko.pl,collinsdictionary.com,crosswordsolver.com,culturequizz.com,daveockop.com,dict.cc,dictionary.cambridge.org,dictionnaire.lerobert.com,divinedaolibrary.com,doviz.com,egitim.net.tr,eponuda.com,euronews.com,exceljet.net,express.co.uk,fandom.com,fossbytes.com,fr.de,freemcserver.net,game8.jp,gamewith.jp,gerbeaud.com,gezondnu.nl,girlschannel.net,happyinshape.com,hb-nippon.com,helpdeskgeek.com,hersfelder-zeitung.de,higherorlowergame.com,hna.de,hochi.news,hollywoodlife.com,houseandgarden.co,index.hr,infinitybuilds.gg,itavisen.no,izurvive.com,km77.com,kprofiles.com,kreuzwortraetsel.de,latlong.net,ldoceonline.com,lejdd.fr,livescience.com,looopings.nl,lootlemon.com,mamastar.jp,merinfo.se,merkur.de,minecraftskins.com,motorbikecatalog.com,motscroises.fr,mrexcel.com,murlok.io,myinstants.com,namemc.com,nemzetisport.hu,neopets.com,neoseeker.com,neowin.net,newatlas.com,nextchessmove.com,nikkansports.com,oeffnungszeitenbuch.de,onemileatatime.com,onlineradiobox.com,optionsprofitcalculator.com,oraridiapertura24.it,oxfordlearnersdictionaries.com,pakkotoisto.com,perezhilton.com,pinterpoin.com,pons.com,ppatour.com,razzball.com,relogioonline.com.br,reneweconomy.com.au,reverso.net,rotowire.com,saita-puls.com,satkurier.pl,scribd.com,sinemalar.com,skinmc.net,slate.com,slideshare.net,sms24.me,songfacts.com,the-crossword-solver.com,thelayoff.com,thetorquereport.com,thingiverse.com,timeful.app,torontosun.com,toyokeizai.net,travelingformiles.com,trilltrill.jp,tunebat.com,tvtv.ca,tvtv.us,ukaudiomart.com,urbandictionary.com,urldecoder.org,usaudiomart.com,vclock.com,watchdocumentaries.com,welt.de,willyweather.*,word-grabber.com,wordshake.com,wort-suchen.de,wykop.pl##^script[data-cfasync="false"][nowprocket]
 bloxd.io##^template:content(script[data-cfasync="false"][nowprocket])
 dnevnik.hr,neowin.net,newatlas.com,razzball.com##^script:has-text(/^\(async\(\)=>\{function.{1,200}\.head.{1,100}\.bind.{1,900}location\.href.{1,100}\}\)\(\);$/)
 divinedaolibrary.com,lejdd.fr,scribd.com,slideshare.net,songfacts.com,tips-and-tricks.co##^script:has-text(/\(async\s*\(\)\s*=>\s*\{\s*try\s*\{\s*(const|var)/)
@@ -14102,7 +14103,6 @@ adslink.pw##+js(nostif, showModal)
 adslink.pw##^script:has-text(chp_ads_blocker_detector)
 jpopsingles.eu##style[id$="-css"]:remove()
 apkcombo.com##+js(aeld, DOMContentLoaded, clientHeight)
-apkcombo.com##div[class*=-ad]
 apkcombo.com##p:has-text(Advertisement)
 instagram.com##main > div div[style*="flex-direction: column;"] > article > div:has(> div:first-child span:has-text(/Ad$|Anzeige|Gesponsert|Sponsored|Geborg|Maksettu kumppanuus|Sponzorováno|Sponsoreret|Χορηγούμενη|Publicidad|Sponsoroitu|Sponsorisé|Bersponsor|Sponsorizzato|広告|광고|Ditaja|Sponset|Gesponsord|Sponsorowane|Patrocinado|Реклама|Sponsrad|ได้รับการสนับสนุน|May Sponsor|Sponsorlu|赞助内容|贊助|প্রযোজিত|પ્રાયોજિત|स्पॉन्सर्ड|Sponzorirano|ಪ್ರಾಯೋಜಿತ|സ്‌പോൺസർ ചെയ്‌തത്|पुरस्‍कृत|प्रायोजित|ਪ੍ਰਾਯੋਜਿਤ|මුදල් ගෙවා ප්‍රචාරය කරන ලදි|Sponzorované|விளம்பரதாரர்கள்|స్పాన్సర్ చేసింది|Được tài trợ|Спонсорирано|Commandité|Sponsorizat|Спонзорисано/))
 instagram.com##article:has(a[href^="https://www.facebook.com/ads/"]):style(height: 0 !important; overflow: hidden !important;)
@@ -17468,7 +17468,6 @@ bing.com#@#.b_ad
 bing.com#@#.b_adLastChild
 bing.com#@#.pa_sb
 bing.com##.b_adLastChild:style(position: absolute !important; top: -9999px !important;)
-bing.com##.b_ad:style(position: absolute !important; top: -9999px !important;)
 bing.com##.pa_sb:style(position: absolute !important; top: -9999px !important;)
 bing.com##.b_restorableLink:remove()
 bing.com##.tob_calcontainer > .slide:has(.rtb_ad_caritem_mvtr)
@@ -23200,6 +23199,8 @@ zeebiz.com,zeenewspunjabi.com,zeenewsodia.com,zeenewskannada.com,zeenewstelugu.c
 yomi.to##[data-shb="1"]
 yomi.to##+js(nowoif)
 simpcity.cr##iframe[id^="__clb-spot_"]
+porofessor.gg##+js(rmnt, script, poroAdblockWall)
+express.co.uk##div[style^="bottom: 0px; left: 0px; position: fixed; width:"][style*="z-index: "]
 @@*$ghide,domain=gplinks.*|skrresults.com
 skrresults.com##center, .main-content, .myTimerDiv, .myTimer, .SmileyBanner, .myWaitingDiv:others()
 skrresults.com##+js(set, document.hidden, false)
@@ -24571,18 +24572,9 @@ pahe.ink##+js(set, Event.prototype.isTrusted, false)
 pahe.ink##+js(rmnt, script, /pushState[\s\S]+popstate/)
 pahe.ink##+js(aeld, popstate)
 pahe.ink##+js(set, history.pushState, noopFunc)
+||aii.sh/webroot/cloud_theme/img/downloadbaner.png
 *$xhr,redirect-rule=nooptext,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
-@@*$xhr,image,frame,stylesheet,1p,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
-@@*$ghide,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus
-||intercelestial.com^$script,1p
-||pahe.plus^$script,1p
-@@||pahe.plus/cloud_theme/build/js/script.min.js?ver=6.6.3|$script,1p
-@@||pahe.plus/build/js/dashboard.min.js?ver=6.6.3|$script,1p
-$script,1p,replace=/JSON\.parse\(decodeURIComponent\([\w\x24]+\)\)(?=,[\w\x24]+=[\w\x24]+,[\w\x24]+=[\w\x24]+\.currentScript\b)/[]/,domain=intercelestial.com|pahe.plus
-$script,1p,replace=/^.{1,3}function.*window.document.{1,4}\s*$//s,domain=intercelestial.com|pahe.plus
-$script,1p,replace=/(?:(?<=([\w\x24]+)=[\w\x24]+\[[\w\x24]+\];[\w\x24]+\[[\w\x24]+\]=!!\[\];)(?=if\(\1\)return;)|(?=if\([\w\x24]+\[([\w\x24]+)\]\)return;[\w\x24]+\[\2\]=!!\[\],))/return 1;/g,domain=clksz.com|srnky.com|intercelestial.com|pahe.plus|aii.sh|lnbzi.com|tpi.li|oii.la
-pahe.plus##footer, .text-left, #link-view > [href], .box-main > [href]
-pahe.plus##+js(set, blurred, false)
+@@*$ghide,domain=intercelestial.com|teknoasian.com|linegee.net|pahe.plus|aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
 pahe.plus##+js(aopr, app_vars.force_disable_adblock)
 pahe.plus##+js(aeld, /^(click|mousedown|mouseup|pointerdown|pointerup|touchstart|touchend)$/, /is.*Trusted/)
 pahe.plus##+js(aeld, /^(?:pointerdown|touchstart|pointerup|touchend|mousedown|mouseup|click)$/, (ev))
@@ -24603,44 +24595,6 @@ pahe.plus,intercelestial.com##+js(nowoif)
 pahe.plus,intercelestial.com##+js(trusted-prevent-dom-bypass, Node.prototype.insertBefore, EventTarget)
 pahe.plus,intercelestial.com##+js(aeld, /^(?:pointerdown|pointerup|touchstart|touchend|mousedown|mouseup|click)$/, , elements, window)
 pahe.plus,intercelestial.com##+js(rmnt, script, /\[3\x2c1\x2c4\x2c2\]\[j&3\]/)
-pahe.plus,intercelestial.com##+js(trusted-suppress-native-method, Document.prototype.createElement, /^area$/, prevent)
-pahe.plus,intercelestial.com##+js(aopr, HTMLAreaElement.prototype.href)
-pahe.plus,intercelestial.com##+js(aopr, HTMLIFrameElement.prototype.contentDocument)
-pahe.plus,intercelestial.com##+js(aeld, /^(?:pointerdown|pointerup|touchstart|touchend|mousedown|mouseup|click)$/, native code)
-intercelestial.com,pahe.plus##+js(trusted-suppress-native-method, MouseEvent, /^click$/, abort)
-linegee.net,intercelestial.com,teknoasian.com##.right-sidebar.penci_sidebar.container,.penci-home-popular-posts.container,p,ul,li,[href*="s0-greate"],#sidebar,.post-pagination,.single-breadcrumb.penci-breadcrumb.container,.penci-move-title-above.post-image,#footer-section, .post-related, #comments, .post-share.tags-share-box, .alignleft.wp-caption
-linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(nowoif)
-linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[style*="display: block !important;"]:shadow([id])
-linegee.net,intercelestial.com,teknoasian.com,pahe.plus##body[class][style*="overflow:"]:shadow(div[id])
-linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(set, navigator.userActivation.isActive, false)
-linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(acs, atob, /__|aHR/)
-pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="adfractal.com"]
-pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="admediacore.com"]
-intercelestial.com,pahe.plus##^script:has-text(/window\.__(?:s[a-z0-9]*|p[0-9]+)=/)
-intercelestial.com,pahe.plus##+js(rmnt, script, /_0x|-0x|0x1|duckduckbot|\'parentNode\'|\'apply\'|MpVjXvCFNKoeuUfU|isFinite|\]\[\'/)
-intercelestial.com,pahe.plus##^script:min-text-length(15500)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.attachShadow, /^/, abort, !/challenges\.cloudflare\.com|hcaptcha|recaptcha/)
-srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.prototype.createElementNS, /xhtml/|/^[iI][fF][rR][aA][mM][eE]$/, abort, !/challenges\.cloudflare\.com|hcaptcha|recaptcha/)
-srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.prototype.createElement, /^[iI][fF][rR][aA][mM][eE]$/, abort, !/challenges\.cloudflare\.com|hcaptcha|recaptcha/)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, URL.createObjectURL, /^/, abort)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.setHTMLUnsafe, /^/, abort)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.parseHTMLUnsafe, /^/, abort)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Element.prototype.attachShadow)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Element.prototype.setHTMLUnsafe)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Document.parseHTMLUnsafe)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.insertBefore, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.append, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.prepend, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.after, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.before, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html > :not(head):not(body)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html *:matches-attr(/^data-c[0-9a-f]{8}-[a-z]+$/)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##:is([role="dialog"], [role="alertdialog"])[aria-label*="AdBlock" i]:remove()
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html > *:has(> [role="alertdialog"])
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body > *:has(> [role="alertdialog"])
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html:style(overflow: auto !important)
-intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body:style(overflow: auto !important)
 intercelestial.com#@#+js(adjust-setTimeout, '', *, 0.1)
 ||admediacore.com^$all
 ||usherjusticefalling.com^$popup
@@ -24661,19 +24615,11 @@ aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(nostif, checkAdblock)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(set, blurred, false)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##a[href][target="_blank"]
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##.td-post-template-default.td-container, .banner-inner
-aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##*:not(html, body):has(button[style*="font-weight"][style*="spacing"])
 financeguidz.com,techbixby.com,healthylifez.com,policiesreview.com,hosttbuzz.com,loanbixby.com,ensuretips.com##+js(nowoif)
 financeguidz.com,techbixby.com,healthylifez.com,policiesreview.com,hosttbuzz.com,loanbixby.com,ensuretips.com##+js(nano-sib, /countdown--|getElementById/, *, 0.2)
 financeguidz.com,techbixby.com,healthylifez.com,policiesreview.com,hosttbuzz.com,loanbixby.com,ensuretips.com##+js(nano-stb, getElementById, *, 0.2)
 financeguidz.com,techbixby.com,healthylifez.com,policiesreview.com,hosttbuzz.com,loanbixby.com,ensuretips.com###getnewlink, .wp2continuelink, .getmylink:style(display: block !important;)
 financeguidz.com,techbixby.com,healthylifez.com,policiesreview.com,hosttbuzz.com,loanbixby.com,ensuretips.com###getnewlink, .wp2continuelink, .getmylink, #newtimer:others()
-||aii.sh/webroot/cloud_theme/img/downloadbaner.png
-@@*$ghide,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
-@@.js$xhr,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
-$script,1p,replace=/function\s*\(\s*\)\s*\{\s*\(function\s*\(\s*\)\s*\{\s*var/function(){return;(function(){return; var/g,domain=clksz.com|srnky.com|intercelestial.com|pahe.plus|aii.sh|lnbzi.com|tpi.li|oii.la
-$script,1p,replace=/(?<=\{'use strict';)(?=var [\w\x24]+='[0-9a-z_]{6,}'(?:\+'[0-9a-z_]+')?,[\w\x24]+='[0-9a-z_]{6,}'(?:\+'[0-9a-z_]+')?,[\w\x24]+=window\[[\w\x24]+\];window\[)/return;/,domain=srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la|intercelestial.com|pahe.plus
-$script,1p,replace=/(?<=\)\{)(?=try\{(?:var|const|let) [\w\x24]+=-?parseInt\()/break;/g,domain=clksz.com|srnky.com|intercelestial.com|pahe.plus|aii.sh|lnbzi.com|tpi.li|oii.la
-$script,1p,replace=/(?<=[\w\x24]+=function\(\)\{)(?=return [\w\x24]+;\})/throw 0;/g,domain=clksz.com|srnky.com|intercelestial.com|pahe.plus|aii.sh|lnbzi.com|tpi.li|oii.la
 !#if env_mobile
 xnxx.com,xvideos.com###ad-header-mobile
 jprime.jp##.ad-overlay
@@ -29938,7 +29884,6 @@ threads.com,threads.net##+js(json-prune, require.0.3.0.__bbox.define.[].2.is_lin
 bing.com##+js(href-sanitizer, body a[href^="/rebates/welcome?url=http"], ?url)
 ||bing.com/rebates/welcome?url=http$doc,urlskip=?url
 ||bing.com/alink/link?url=http$doc,urlskip=?url
-||bing.com/web/xlsc.aspx
 bing.com##+js(href-sanitizer, a[href*="bing.com/ck/a"], ?u /^a1(.*)$/ -base64)
 ||bing.com/ck/a*u=a1$doc,urlskip=?u /^a1(.*)$/ -safebase64
 ||ds1.nl/redirect/*^dai_url=http$doc,urlskip=?dai_url
@@ -31700,11 +31645,14 @@ dogdrip.net,smsonline.cloud##+js(nostif, )](this\,..., 3000-6000)
 smsonline.cloud##+js(nostif, (new Error(, 3000-6000)
 smsonline.cloud##aside[class^="css-"]:has(> p:has-text(Advertisement) + ins.adsbygoogle)
 ||loader.nyitvatartas24.hu^
-bing.com##+js(no-xhr-if, /fd/ls/lsp.aspx)
+bing.com##+js(no-xhr-if, /web/xlsc.aspx)
 bing.com##+js(trusted-replace-node-text, script, function processEmbImg, 'location.pathname.startsWith("/search")&&(document.querySelector("ol#b_results > li.b_algo > .b_title > h2 > a[id][ads]")||window.addEventListener("scroll",(()=>{for(const t of Object.keys(window).sort())"function"==typeof window[t]&&/^[a-z]+$/.test(t)&&document.querySelector("ol#b_results > li.b_algo > .b_title > h2 > a#"+t)?.setAttribute?.("ads","")})));function processEmbImg', sedCount, 1)
 bing.com##ol#b_results > li.b_algo:has(> .b_title > h2 > a[id][ads])
 bing.com##ol#b_results > li:has(> :is(.b_tpcn, .b_title, h2) a[href^="https://www.bing.com/aclk?"])
 bing.com##ol#b_results > li.b_algo:has(.b_lineclamp3:matches-css-before(content:/^url\(\Sdata:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAD.AAAA/))
+bing.com##.b_adTop + li[style="display: inline-block;"][data-bm]
+||bing.com/web/xlsc.aspx$badfilter
+bing.com#@#.b_ad:style(position: absolute !important; top: -9999px !important;)
 @@*$image,xhr,domain=bg-gledai.*|gledaitv.*|cdn.gledaitv.*|bg-gledai.video|gledaitv.fan|gledaitv.live
 @@*$ghide,domain=bg-gledai.*|gledaitv.*|cdn.gledaitv.*|bg-gledai.video|gledaitv.fan|gledaitv.live
 @@||pagead2.googlesyndication.com^$script,domain=bg-gledai.*|gledaitv.*|bg-gledai.video|gledaitv.fan|gledaitv.live
@@ -31873,8 +31821,87 @@ ligainsider.de##+js(trusted-replace-argument, document.getElementById, 0, '', co
 ligainsider.de##+js(nostif, /unknown|BLOCKED/i)
 iplookup.flagfox.net##.adsbygoogle
 ||api.community.fox.com/*/metrics$badfilter
-socialxup.com##a[data-track="popular_growth_click"]
-socialxup.com##div[role="complementary"] > div > div > div:not(.flex)
+socialxup.com##a:has([data-track])
+socialxup.com##div[role="complementary"] > div > div > div:not([class="flex items-center gap-2.5 rounded-lg p-2 hover:bg-gray-50 transition-colors"])
+||intercelestial.com^$~doc,~beacon
+||pahe.plus^$~doc
+@@||pahe.plus/cloud_theme/build/js/script.min.js?ver=6.6.3|$script,1p
+@@||pahe.plus/build/js/dashboard.min.js?ver=6.6.3|$script,1p
+@@||pahe.plus/links/go|$xhr,1p
+@@||intercelestial.com/wp-content/themes/sore/main.css?ver=8.4.2|$css,1p
+@@||pahe.plus/cloud_theme/build/css/styles.min.css?ver=6.6.3|$css,1p
+@@||pahe.plus/build/css/dashboard.min.css?ver=6.6.3|$css,1p
+@@||pahe.plus/favicon.ico|$image,1p
+@@||pahe.plus/cloud_theme/build/img/footer.jpg|$image,1p
+@@||pahe.plus/cloud_theme/build/img/header.jpg|$image,1p
+@@||pahe.plus/assets/methods/paypal.png|$image,1p
+@@||pahe.plus/assets/methods/webmoney.png|$image,1p
+@@||pahe.plus/cloud_theme/img/right-arrow.png|$image,1p
+@@||pahe.plus/cloud_theme/build/img/world-map.png|$image,1p
+@@||pahe.plus/cloud_theme/build/img/chart.png|$image,1p
+@@||pahe.plus/cloud_theme/build/img/spritesheet.png|$image,1p
+@@||pahe.plus/cloud_theme/build/img/cloud.png|$image,1p
+$script,1p,replace=/JSON\.parse\(decodeURIComponent\([\w\x24]+\)\)(?=,[\w\x24]+=[\w\x24]+,[\w\x24]+=[\w\x24]+\.currentScript\b)/[]/,domain=intercelestial.com|pahe.plus
+$script,1p,replace=/^.{1,3}function.*window.document.{1,4}\s*$//s,domain=intercelestial.com|pahe.plus
+$script,1p,replace=/(?:(?<=([\w\x24]+)=[\w\x24]+\[[\w\x24]+\];[\w\x24]+\[[\w\x24]+\]=!!\[\];)(?=if\(\1\)return;)|(?=if\([\w\x24]+\[([\w\x24]+)\]\)return;[\w\x24]+\[\2\]=!!\[\],))/return 1;/g,domain=clksz.com|srnky.com|intercelestial.com|pahe.plus|aii.sh|lnbzi.com|tpi.li|oii.la
+pahe.plus##footer, .text-left, #link-view > [href], .box-main > [href]
+pahe.plus##+js(set, blurred, false)
+pahe.plus,intercelestial.com##+js(trusted-suppress-native-method, Document.prototype.createElement, /^area$/, prevent)
+pahe.plus,intercelestial.com##+js(aopr, HTMLAreaElement.prototype.href)
+pahe.plus,intercelestial.com##+js(aopr, HTMLIFrameElement.prototype.contentDocument)
+pahe.plus,intercelestial.com##+js(aeld, /^(?:pointerdown|pointerup|touchstart|touchend|mousedown|mouseup|click)$/, native code)
+intercelestial.com,pahe.plus##+js(trusted-suppress-native-method, MouseEvent, /^click$/, abort)
+linegee.net,intercelestial.com,teknoasian.com##.right-sidebar.penci_sidebar.container,.penci-home-popular-posts.container,p,ul,li,[href*="s0-greate"],#sidebar,.post-pagination,.single-breadcrumb.penci-breadcrumb.container,.penci-move-title-above.post-image,#footer-section, .post-related, #comments, .post-share.tags-share-box, .alignleft.wp-caption
+linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(nowoif)
+linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[style*="display: block !important;"]:shadow([id])
+linegee.net,intercelestial.com,teknoasian.com,pahe.plus##body[class][style*="overflow:"]:shadow(div[id])
+linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(set, navigator.userActivation.isActive, false)
+linegee.net,intercelestial.com,teknoasian.com,pahe.plus##+js(acs, atob, /__|aHR/)
+pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="adfractal.com"]
+pahe.ink,linegee.net,intercelestial.com,teknoasian.com,pahe.plus##[href*="admediacore.com"]
+intercelestial.com,pahe.plus##^script:has-text(/window\.__(?:s[a-z0-9]*|p[0-9]+)=/)
+intercelestial.com,pahe.plus##+js(rmnt, script, /_0x|-0x|0x1|duckduckbot|decodeURIComponent|getAttribute|innerHTML\;|parentNode|removeChild|insertBefore|TextDecoder|Int8Array|\(window\)|contact-form-|isFinite|getResponseHeader/)
+intercelestial.com,pahe.plus##+js(rmnt, script, /[a-zA-Z0-9]{500}/)
+intercelestial.com,pahe.plus##+js(rmnt, #text, /[a-zA-Z0-9\-\_]{1000\,}/)
+*$csp=script-src 'self' 'unsafe-inline' *,domain=intercelestial.com|pahe.plus
+intercelestial.com,pahe.plus##^script:min-text-length(12500)
+intercelestial.com,pahe.plus##^template:min-text-length(12500)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.attachShadow, /^/, abort, !/challenges\.cloudflare\.com|hcaptcha|recaptcha/)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Node.prototype.appendChild, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Node.prototype.insertBefore, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Node.prototype.replaceChild, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.append, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.prepend, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.after, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.before, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.replaceWith, /HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.insertAdjacentElement, /^/|/HTMLIFrameElement/, abort, /^(?![\s\S]*challenges\.cloudflare\.com)[\s\S]*\/script\.min\.js/)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Navigator.prototype.sendBeacon, /\/i\/[0-9a-f]{8}\/[0-9a-f]{10}|\/api\/v1\/|[?&]ver=[0-9a-z]{6}\.[0-9a-f]{8}/, prevent)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(prevent-fetch, /\/i\/[0-9a-f]{8}\/[0-9a-f]{10}|\/api\/v1\/|[?&]ver=[0-9a-z]{6}\.[0-9a-f]{8}/)
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##iframe:is([aria-label="Notice"], [style*="2147483647"])
+srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##iframe:matches-css(position: fixed):matches-css(z-index: /^[1-9]\d{8,9}$/):remove()
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, URL.createObjectURL, /^/, abort)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Element.prototype.setHTMLUnsafe, /^/, abort)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-suppress-native-method, Document.parseHTMLUnsafe, /^/, abort)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Element.prototype.attachShadow)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Element.prototype.setHTMLUnsafe)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Document.parseHTMLUnsafe)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Node.prototype.insertBefore, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.append, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.prepend, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.after, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.before, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html > :not(head):not(body)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html *:matches-attr(/^data-c[0-9a-f]{8}-[a-z]+$/)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##:is([role="dialog"], [role="alertdialog"])[aria-label*="AdBlock" i]:remove()
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html > *:has(> [role="alertdialog"])
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body > *:has(> [role="alertdialog"])
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html iframe:not([src^="https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/"][sandbox], [src^="https://newassets.hcaptcha.com/captcha/v"][title])
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##html:style(overflow: auto !important)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##body:style(overflow: auto !important)
+@@.js$xhr,domain=aii.sh|lnbzi.com|clksz.com|tpi.li|oii.la|srnky.com
+$script,1p,replace=/function\s*\(\s*\)\s*\{\s*\(function\s*\(\s*\)\s*\{\s*var/function(){return;(function(){return; var/g,domain=clksz.com|srnky.com|intercelestial.com|pahe.plus|aii.sh|lnbzi.com|tpi.li|oii.la
 ! ---------- uBlock filters - Unbreak ----------
 @@||awstrack.me/*auth.coindesk.com$doc,popup
 @@||awstrack.me/*cmd=ac-inactive-restore$doc,popup
@@ -45276,6 +45303,7 @@ _800x80_
 ##.dcmads
 ##.dd-ad
 ##.dd-ad-container
+##.dd-dialog-wrapper .response__promoted
 ##.deckAd
 ##.deckads
 ##.demand-supply
@@ -49960,6 +49988,7 @@ browsershots.org#@#.advert_area
 ||183nq1tht933j77g.cfd^
 ||184c4i95p.de^
 ||1857db6b77.com^
+||18624e1f4c.com^
 ||186494d0e1.com^
 ||18651885bc.com^
 ||18aa7dae85.com^
@@ -50249,6 +50278,7 @@ browsershots.org#@#.advert_area
 ||2v378cds.xyz^
 ||2v6pb5xbhunnmy8o.cfd^
 ||2vwe1wkqlivkj2o.cfd^
+||2y8mow8wrzgf45m6yo2o5n.cfd^
 ||2yh6rubr2nwkyyrx.cfd^
 ||2ykz4plj.xyz^
 ||2znolon4vv2i1e1vm1v6cfup29euej.cfd^
@@ -50473,6 +50503,7 @@ browsershots.org#@#.advert_area
 ||4lbk4yuhj5upn7vvkl.cfd^
 ||4lu114x7k9ef6qr82.cfd^
 ||4mhzgizyw28rfr.cfd^
+||4mib7g1kh6b1lutttzr8qrwn.cfd^
 ||4n7nlz26xpmezw8887ucz4o1f6ufkgqe.cfd^
 ||4oiv13glf8cfb73qpwp8tb7l.cfd^
 ||4p74i5b6.de^
@@ -51143,6 +51174,7 @@ browsershots.org#@#.advert_area
 ||abnormalitylovingmammal.com^
 ||aboachipihdor.space^
 ||aboardpoodlechat.com^
+||abolisheluated.cfd^
 ||abolt.xyz^
 ||abomwngcpvlot.site^
 ||abonnementtripleexplore.com^
@@ -51607,6 +51639,7 @@ browsershots.org#@#.advert_area
 ||adnotebook.com^
 ||adnxs.com^
 ||adnxs.net^
+||adnz.co^
 ||adocean.pl^
 ||adodishonourcrutch.com^
 ||adokutrtb.com^
@@ -51929,6 +51962,7 @@ browsershots.org#@#.advert_area
 ||af6ca65844.com^
 ||af9bb5da67.com^
 ||afanglffjywuu.site^
+||afarasympus.com^
 ||afcontent.net^
 ||afcwphzvleh.com^
 ||afcyhf.com^
@@ -52106,6 +52140,7 @@ browsershots.org#@#.advert_area
 ||aggregationabsorption.com^
 ||aggvurollo.in^
 ||aghascodeine.cyou^
+||aghlbivnlfkpw.online^
 ||agile-association.pro^
 ||agileskincareunrented.com^
 ||agistskronur.com^
@@ -52134,6 +52169,7 @@ browsershots.org#@#.advert_area
 ||aglfelmefbclw.online^
 ||agmffsouzfdzs.space^
 ||agmtrk.com^
+||agnatdovens.rest^
 ||agnelbehung.com^
 ||agnizequeach.cfd^
 ||agnruzedegphs.site^
@@ -52364,6 +52400,7 @@ browsershots.org#@#.advert_area
 ||akkbjtlcprkay.online^
 ||aklhuzbcqwogt.online^
 ||aklszjjafjjuq.online^
+||akmebcvieapnx.website^
 ||akmwjtoqyzvtz.site^
 ||akmxts.com^
 ||aknadnauhsmgu.space^
@@ -52385,6 +52422,7 @@ browsershots.org#@#.advert_area
 ||akvlgenevpivg.online^
 ||akvnwoxruo.in^
 ||akvosbllbxzkx.online^
+||akwciuqgmrzcm.com^
 ||akxttaqmivp.in^
 ||akycldymoyxpd.online^
 ||akydxrphsdaaq.site^
@@ -52418,6 +52456,7 @@ browsershots.org#@#.advert_area
 ||alcpzycmbdmpt.space^
 ||alczpohhzjaag.online^
 ||aldazincackled.shop^
+||alderdesk.site^
 ||aldersnowflake.com^
 ||aldidequegh.cfd^
 ||aldoct.xyz^
@@ -52427,6 +52466,7 @@ browsershots.org#@#.advert_area
 ||alegerpitangaganzie.cfd^
 ||aleilu.com^
 ||alemjyfnnatmn.site^
+||alenchavel.com^
 ||alengthmoho.cfd^
 ||alenreysonglirine.cfd^
 ||alephbartsia.qpon^
@@ -52456,6 +52496,7 @@ browsershots.org#@#.advert_area
 ||algkrqjbvnoib.online^
 ||alglhogzeqhel.site^
 ||algomandarcy.rest^
+||algosisarsenic.com^
 ||alhkanbodrbve.online^
 ||alhrghtkvtwvz.online^
 ||aliasfoot.com^
@@ -52597,6 +52638,7 @@ browsershots.org#@#.advert_area
 ||alysson.de^
 ||alzilcohddyyx.online^
 ||alzuogujpnija.website^
+||alzvsinwpzssm.site^
 ||am15.net^
 ||amaamahpbrt.com^
 ||amacos.click^
@@ -52704,6 +52746,7 @@ browsershots.org#@#.advert_area
 ||amtrakcitee.com^
 ||amtropiusr.com^
 ||amueqxezmlmht.site^
+||amuheocqcqfah.space^
 ||amuletshaped.com^
 ||amuletsourcemadden.com^
 ||amullainvised.com^
@@ -52891,6 +52934,7 @@ browsershots.org#@#.advert_area
 ||antique-average.com^
 ||antiquepillar.com^
 ||antiquerelation.com^
+||antiquesbid.com^
 ||antirustexistingtaking.com^
 ||antisunvampire.cyou^
 ||antlerlode.com^
@@ -53094,6 +53138,7 @@ browsershots.org#@#.advert_area
 ||aqtatiupixndy.space^
 ||aqtetrwhcthre.website^
 ||aquakebesognetrips.cyou^
+||aquaticcrane.com^
 ||aquaticsulpho.com^
 ||aqubzryzaqdxe.space^
 ||aquentlytujim.com^
@@ -53507,6 +53552,7 @@ browsershots.org#@#.advert_area
 ||atticalfaut.cfd^
 ||atticequiles.com^
 ||attirecideryeah.com^
+||attiregarden.com^
 ||attozgqfafig.in^
 ||attpmhuguafrl.space^
 ||attractivecutier9t3.com^
@@ -53741,6 +53787,7 @@ browsershots.org#@#.advert_area
 ||awhihqvroworu.space^
 ||awhilediplomagloss.com^
 ||awiikkjgstrym.online^
+||awinksercial.cfd^
 ||awjvkqtpixelu.space^
 ||awkzelrfgaudx.space^
 ||awlatdaxts.in^
@@ -54258,6 +54305,7 @@ browsershots.org#@#.advert_area
 ||bbunieesjwuiz.space^
 ||bbvsfhmdpkyrf.online^
 ||bbxkqbbqwzojv.space^
+||bbyqrubxbzdxq.site^
 ||bbytakgwashdp.online^
 ||bbyypnqu.com^
 ||bbyyqitxuplnz.site^
@@ -54315,6 +54363,7 @@ browsershots.org#@#.advert_area
 ||bdethylicsubduct.cfd^
 ||bdfqhtklreerb.space^
 ||bdfrzlzxuibgx.online^
+||bdgbbsgomusuk.site^
 ||bdgjxsspyupcn.site^
 ||bdhymnytgaota.space^
 ||bdikjljwzgycz.space^
@@ -54361,6 +54410,7 @@ browsershots.org#@#.advert_area
 ||bebmkppcgcnql.website^
 ||bebont.xyz^
 ||bebraveknob.com^
+||becardkon.rest^
 ||becausepop.com^
 ||becketcoffee.com^
 ||beckslouping.cfd^
@@ -54662,6 +54712,7 @@ browsershots.org#@#.advert_area
 ||bfpartners.click^
 ||bfpqspjqaj.com^
 ||bfqdxhotjrmhc.space^
+||bfqfidaergfbb.online^
 ||bfrbthswzgsam.website^
 ||bfrjiwydcakxu.site^
 ||bfrkkmogbrfua.site^
@@ -54708,6 +54759,7 @@ browsershots.org#@#.advert_area
 ||bhabarhyoids.cyou^
 ||bharuwwiroj.in^
 ||bhavkiyrxbifv.space^
+||bhbhipyntjvnt.online^
 ||bhbqucvximyls.space^
 ||bhbupjuxebpxd.online^
 ||bhbydrisbxmnu.site^
@@ -54751,6 +54803,7 @@ browsershots.org#@#.advert_area
 ||biaxalwoibe.com^
 ||biberonambler.qpon^
 ||bibrhubxbyyfq.site^
+||bibxzvtmjunda.site^
 ||bicea.org^
 ||bicotbohfma.in^
 ||bicqfuzamos.in^
@@ -54915,6 +54968,7 @@ browsershots.org#@#.advert_area
 ||bjdnqdbmktbhm.website^
 ||bjfkvoefawvwv.site^
 ||bjgjunljwykym.space^
+||bjgqjjewwoowp.online^
 ||bjhpnzkjyibyx.site^
 ||bjhybbatjwimu.website^
 ||bjjipyreqzlnh.website^
@@ -54982,6 +55036,7 @@ browsershots.org#@#.advert_area
 ||bkqodnnsomnon.website^
 ||bkstwfdfozser.site^
 ||bkuntihdhjwpd.site^
+||bkvheslygnluu.website^
 ||bkvoydbakinlq.online^
 ||bkxnutagaejor.online^
 ||bkxsdhfljwjlc.online^
@@ -55134,6 +55189,7 @@ browsershots.org#@#.advert_area
 ||blyrcarsysnux.site^
 ||blzctuubmxcjo.site^
 ||blzuqiqqvosqt.online^
+||bm4hkptzkn3kjn5uppr1rwmeg9jkvv3.rest^
 ||bm5unauv.xyz^
 ||bmastxiarsrug.online^
 ||bmblhpkrasrmu.space^
@@ -55776,6 +55832,7 @@ browsershots.org#@#.advert_area
 ||bsbrcdna.com^
 ||bsdudarncaiytz.com^
 ||bservr.com^
+||bsfrhhslvycdc.online^
 ||bsfwoiljskare.site^
 ||bsgbcdzmvggpc.site^
 ||bsgbd77l.de^
@@ -55819,6 +55876,7 @@ browsershots.org#@#.advert_area
 ||btekrsdtyobog.site^
 ||btexxvlas.com^
 ||btftejndwlagu.online^
+||btgjujpxdvkfo.online^
 ||btgjxrcjhfuwx.site^
 ||bthtcgwaniavh.website^
 ||btigqcwhcefhq.site^
@@ -55907,6 +55965,7 @@ browsershots.org#@#.advert_area
 ||bugpuk.ru^
 ||bugs2022.com^
 ||bugscrawled.com^
+||bugsleany.rest^
 ||bugsuntress.cfd^
 ||buhhrcekgaspp.space^
 ||buiimifrliflc.website^
@@ -56133,6 +56192,7 @@ browsershots.org#@#.advert_area
 ||bxtubfjlscnxw.space^
 ||bxtxxmqhrhtge.site^
 ||bxtzeegktwvkx.website^
+||bxugnxlnahvsl.site^
 ||bxvuyljdhjtim.site^
 ||bxvvzylxihzoh.space^
 ||bxvxiomxjfeba.online^
@@ -56184,6 +56244,7 @@ browsershots.org#@#.advert_area
 ||bzdljwenoqfbw.online^
 ||bzdtdagnyiven.space^
 ||bzdutznootnvg.website^
+||bzeofwfstrgb.com^
 ||bzeospwyuungc.site^
 ||bzlhbajvnuatq.site^
 ||bzltavhalapzv.online^
@@ -56797,6 +56858,7 @@ browsershots.org#@#.advert_area
 ||cellaradorn.com^
 ||cellarverus.cyou^
 ||cellfancied.com^
+||cellingcrankle.com^
 ||celloseuncribblankly.cfd^
 ||celluledrow.cfd^
 ||celoe.xyz^
@@ -57349,6 +57411,7 @@ browsershots.org#@#.advert_area
 ||clankexpelledidentification.com^
 ||clanksubjectprecede.com^
 ||clannotillortale.com^
+||clapnetslicklywarine.cyou^
 ||claresexactas.cyou^
 ||clarinaseamostesseda.cfd^
 ||clarinmeanest.com^
@@ -57611,6 +57674,7 @@ browsershots.org#@#.advert_area
 ||cnevlso.com^
 ||cneygrvmtgkwg.online^
 ||cnfgthelltffc.site^
+||cnhogpntxdumw.website^
 ||cnhuxrpiawywk.space^
 ||cniaautrk.com^
 ||cnjikkiehkpea.site^
@@ -58056,6 +58120,7 @@ browsershots.org#@#.advert_area
 ||corkdeclarationfourteenth.com^
 ||corkingmauling.cyou^
 ||corneaautomencuriate.cyou^
+||corneasullens.cfd^
 ||cornedmurrina.com^
 ||corneey.com^
 ||corneredtomb.com^
@@ -59178,6 +59243,7 @@ browsershots.org#@#.advert_area
 ||dbhyflmvdngif.site^
 ||dbijezouim.com^
 ||dbjgerjoxzdmq.space^
+||dblylehfuougy.website^
 ||dbmdcbdaopj.com^
 ||dbmlkpqrktyto.online^
 ||dbnivsmljtdbk.space^
@@ -59394,6 +59460,7 @@ browsershots.org#@#.advert_area
 ||definitive-discount.pro^
 ||definitive-priority.com^
 ||definitivedinner.com^
+||defixsodssamuin.cyou^
 ||defmkxdiltzhi.space^
 ||defocustrigla.cyou^
 ||deforcesapful.com^
@@ -59489,6 +59556,7 @@ browsershots.org#@#.advert_area
 ||demolitionnutsgrease.com^
 ||demolitionzerostomach.com^
 ||demonicclanstarch.com^
+||demovedizzard.click^
 ||demowebcode.online^
 ||demtefwuys.com^
 ||denariibrocked.com^
@@ -59755,6 +59823,7 @@ browsershots.org#@#.advert_area
 ||diedricmenaces.cfd^
 ||diessnldvrste.space^
 ||diettedpeh.cyou^
+||difficult-bit.pro^
 ||difficultblock.com^
 ||difficultyanthonymode.com^
 ||difficultywithhold.com^
@@ -60012,6 +60081,7 @@ browsershots.org#@#.advert_area
 ||diznhebu.com^
 ||dizzydiamond.pro^
 ||dizzyshow.com^
+||dizzyvirus.pro^
 ||dj-updates.com^
 ||dj2550.com^
 ||djbrsguqvbhmv.space^
@@ -60065,6 +60135,7 @@ browsershots.org#@#.advert_area
 ||dkkqqhonowers.site^
 ||dklbedash.com^
 ||dkniiqebuamow.online^
+||dkoccyhty.in^
 ||dkogasrysffmn.space^
 ||dkoyoemelselm.site^
 ||dkrbus.com^
@@ -60609,6 +60680,7 @@ browsershots.org#@#.advert_area
 ||dsdssq.com^
 ||dsdvym.com^
 ||dsdwlk.com^
+||dsdwvy.click^
 ||dsdxgl.com^
 ||dsdxyk.com^
 ||dsdxyl.com^
@@ -61145,6 +61217,7 @@ browsershots.org#@#.advert_area
 ||dybutryvnbsxc.website^
 ||dydgzmzpdbfqm.com^
 ||dyeingsbayamo.com^
+||dyeqdehokpszs.site^
 ||dyetcannotc.org^
 ||dyfgcrawaagty.online^
 ||dyfitkemuvewh.space^
@@ -61517,6 +61590,7 @@ browsershots.org#@#.advert_area
 ||eevpcwprwofhz.online^
 ||eexdpbhuaohsx.online^
 ||eeybexiamabwa.site^
+||eezqtxlirtoln.site^
 ||eeztfgqkdagfl.online^
 ||ef5787f742.com^
 ||efb25c42eb.com^
@@ -62377,6 +62451,7 @@ browsershots.org#@#.advert_area
 ||eryngoslunches.com^
 ||erypnmwayaibe.space^
 ||erysilenitmanb.com^
+||erzrdrobhzdui.website^
 ||esapzrriidvwh.space^
 ||esawbynaavjmi.online^
 ||escalatenetwork.com^
@@ -62535,6 +62610,7 @@ browsershots.org#@#.advert_area
 ||eustmtegiln.com^
 ||eutgbfzcrepne.online^
 ||eutifqebn.com^
+||euuuqcpwmsjej.online^
 ||euvdyv.com^
 ||euxeqpxgrczcg.online^
 ||euxifwwuodhwx.website^
@@ -62577,6 +62653,8 @@ browsershots.org#@#.advert_area
 ||evitinglaniardbaga.cyou^
 ||evkiqntfztshq.online^
 ||evkjlmtnqwwcu.space^
+||evkragzvymjry.online^
+||evlwosvmpxjnl.space^
 ||evmdamxavzsgk.website^
 ||evmxvermhmljo.website^
 ||evmyclkocfcnr.space^
@@ -62587,6 +62665,7 @@ browsershots.org#@#.advert_area
 ||evrfoazjvoism.website^
 ||evrgtqetom.com^
 ||evrlbehgntzaz.online^
+||evrydlsytvlje.website^
 ||evydkddccddiw.online^
 ||evynujgbglxzi.space^
 ||evzonebesague.qpon^
@@ -63127,6 +63206,7 @@ browsershots.org#@#.advert_area
 ||fc2-ppv.xyz^
 ||fc2plus.site^
 ||fc89e6593f.com^
+||fcagjdefttxkz.website^
 ||fccinteractive.com^
 ||fcciyjcrcopsw.online^
 ||fccqqfbwvrgo.com^
@@ -63240,6 +63320,7 @@ browsershots.org#@#.advert_area
 ||fellowshiplyricsceasless.com^
 ||fellowsoptimes.rest^
 ||fellowunsulkysud.cyou^
+||felonrydaitya.cyou^
 ||felor.xyz^
 ||feltmansambhar.cyou^
 ||feluccabellota.com^
@@ -63596,6 +63677,7 @@ browsershots.org#@#.advert_area
 ||fjhqfcgfahfhw.site^
 ||fjjdwjwtfnouy.website^
 ||fjlcversoivxy.site^
+||fjmnpvnmxugih.space^
 ||fjnewmaqhadha.online^
 ||fjpqxokekvgak.website^
 ||fjpqyccvpqxja.site^
@@ -64067,6 +64149,7 @@ browsershots.org#@#.advert_area
 ||fplxwidbwpfd.com^
 ||fpnhzkvbascxn.space^
 ||fpnpmcdn.net^
+||fpnriyosbcpta.site^
 ||fpoejuyzgqoss.site^
 ||fpofgwxhxtjaj.online^
 ||fponhion.in^
@@ -64107,6 +64190,7 @@ browsershots.org#@#.advert_area
 ||fqnmegffvlejy.online^
 ||fqnvwpmh.com^
 ||fqnyhgtgfenpf.site^
+||fqoihmsjuqadx.site^
 ||fqoncscqpnypa.online^
 ||fqqwubotkwynt.site^
 ||fqrbsgwelcypat.com^
@@ -64278,6 +64362,7 @@ browsershots.org#@#.advert_area
 ||fsjftgqefefds.online^
 ||fskamdkxhobeu.site^
 ||fsknvrmtznthn.online^
+||fslibwmrpzbez.website^
 ||fsmfceljvhwfg.space^
 ||fsnkdjtnifxze.site^
 ||fsosaocjrfcql.site^
@@ -64363,6 +64448,7 @@ browsershots.org#@#.advert_area
 ||fulhamsganoduscleche.qpon^
 ||fullambiontlabis.cyou^
 ||fullchemistry.com^
+||fullestredbirdbabine.cfd^
 ||fullfoetus.com^
 ||fulltraffic.net^
 ||fulohsdudxyhc.site^
@@ -64544,6 +64630,7 @@ browsershots.org#@#.advert_area
 ||fynox.xyz^
 ||fynteqdwryfvo.online^
 ||fynuparszvqsd.space^
+||fynzfggljandi.site^
 ||fyovqgkrvoiyo.website^
 ||fyqvlsvraskhk.online^
 ||fyyakrzubolls.online^
@@ -64652,6 +64739,7 @@ browsershots.org#@#.advert_area
 ||galotop1.com^
 ||galpcdlrs.com^
 ||galrnswqwqlik.site^
+||galyacspates.com^
 ||galybgqqxjhil.space^
 ||gamazi.com^
 ||gambadudman.com^
@@ -64817,6 +64905,7 @@ browsershots.org#@#.advert_area
 ||gcbjctupujjsn.website^
 ||gcbwpfwpaumpho.com^
 ||gccdigaixnjow.site^
+||gccmpeucdsrrh.website^
 ||gcdcogweel.com^
 ||gcedzxjqncgacv.com^
 ||gcenter.it^
@@ -65062,6 +65151,7 @@ browsershots.org#@#.advert_area
 ||ggifutcilvsbb.online^
 ||ggifvakvysycu.site^
 ||ggiscozcogsga.online^
+||ggkfpknaqbgsh.website^
 ||gglvfczegumro.site^
 ||gglx.me^
 ||ggmseqjtwwslm.space^
@@ -65232,6 +65322,7 @@ browsershots.org#@#.advert_area
 ||gizgyjlxqmokh.online^
 ||gjanudhvhdqcd.online^
 ||gjcvvmwz.com^
+||gjepayfbmonry.site^
 ||gjfayongoeneq.space^
 ||gjgfkqrkmfaju.site^
 ||gjgygejwispoo.space^
@@ -65484,6 +65575,7 @@ browsershots.org#@#.advert_area
 ||gnjmcxihuqy.com^
 ||gnkyjrriwbbde.site^
 ||gnlmaqgvmwbkk.space^
+||gnmqgcrrs.com^
 ||gnmwgrnyprdhs.website^
 ||gnowknhepfxie.website^
 ||gnpqqrcdkzefx.website^
@@ -66101,6 +66193,7 @@ browsershots.org#@#.advert_area
 ||gvixyvsnwozsr.online^
 ||gvjhwvhmvidfh.website^
 ||gvkkgyozxagzk.website^
+||gvlxlnncgusni.site^
 ||gvmwjancrvduk.site^
 ||gvokvcwudjzfb.website^
 ||gvokwoqawlwym.space^
@@ -66237,6 +66330,7 @@ browsershots.org#@#.advert_area
 ||gzkzidlwj.com^
 ||gzlcdrxypijir.site^
 ||gzlqxjxjdnkhn.online^
+||gzlzsivmgbooh.space^
 ||gzmftfhecexxm.com^
 ||gznyfblintdcj.website^
 ||gzooedejrrjog.website^
@@ -66545,6 +66639,7 @@ browsershots.org#@#.advert_area
 ||hbpfqkq4c38it4.cfd^
 ||hbpvbimhohfls.space^
 ||hbpwxguusxnzg.website^
+||hbqnqjgwxaist.space^
 ||hbqoawdapasiv.space^
 ||hbr2czm7pfy994i.rest^
 ||hbrozkhxvxiiu.site^
@@ -66896,6 +66991,7 @@ browsershots.org#@#.advert_area
 ||hhzkzyskjyqja.online^
 ||hhztfzqnmduga.space^
 ||hiabeoqxxqnec.online^
+||hiannexe.click^
 ||hiantcoling.cyou^
 ||hiasor.com^
 ||hiationpescod.cyou^
@@ -67160,6 +67256,7 @@ browsershots.org#@#.advert_area
 ||hnijgggjpzfrn.com^
 ||hnizzwyxyqcfa.online^
 ||hnksvwqkgdmuj.site^
+||hnlfpaeoqywud.online^
 ||hnmonkedguxxl.website^
 ||hnnwonwjeiqpq.space^
 ||hnodmvcgffene.space^
@@ -67566,6 +67663,7 @@ browsershots.org#@#.advert_area
 ||hubhc.com^
 ||hubhoisableto.org^
 ||hubhubhub.name^
+||hubkbjlyzdtmw.site^
 ||hublosk.com^
 ||hubrisone.com^
 ||huduuvyknopjh.space^
@@ -67845,6 +67943,7 @@ browsershots.org#@#.advert_area
 ||hzqqldqfjsyjn.site^
 ||hzqyculacmrpi.site^
 ||hzr0dm28m17c.com^
+||hzssqdfpqxlhw.website^
 ||hztyxtbcouoas.site^
 ||hzusggbhniujn.online^
 ||hzvlnrfnndonf.site^
@@ -67930,6 +68029,7 @@ browsershots.org#@#.advert_area
 ||iblhxcakckfxu.site^
 ||ibmfunk.com^
 ||ibqaskidumqqd.space^
+||ibqoiuyqonaxb.space^
 ||ibrhkpnhwzvbv.online^
 ||ibryte.com^
 ||ibsbjipbonaxj.site^
@@ -68096,11 +68196,13 @@ browsershots.org#@#.advert_area
 ||igcbjsdkueyxv.site^
 ||igcklpzai.com^
 ||igenriolky.com^
+||igeoxfxleuquc.space^
 ||igfgnaesszzpk.space^
 ||iggcszxljlchr.website^
 ||iggfwsbqonyyw.online^
 ||ighogaish.com^
 ||iginimhtppjum.website^
+||igjzfpowzyidt.space^
 ||igkhupjtzyaaa.space^
 ||iglesiacondue.qpon^
 ||iglinptrmtzff.site^
@@ -68185,6 +68287,7 @@ browsershots.org#@#.advert_area
 ||iiudqzonbgwtd.site^
 ||iiuzelzusndqi.website^
 ||iivamyxafrbjk.site^
+||iiwexjxkkvabh.website^
 ||iiwkyrrdmmbvw.site^
 ||iiwlirgydeexl.online^
 ||iiwswxhgyusee.online^
@@ -69536,6 +69639,7 @@ browsershots.org#@#.advert_area
 ||jefigdunsfsyi.online^
 ||jeflakrlrdysq.website^
 ||jegjuitgvavuz.space^
+||jeglwuchnjona.online^
 ||jeiosljpivujj.site^
 ||jeiuukvjmedjs.space^
 ||jeiwumcsw.com^
@@ -69557,6 +69661,7 @@ browsershots.org#@#.advert_area
 ||jeroljimunkkv.space^
 ||jeront.xyz^
 ||jeroud.com^
+||jerquedgurnardlawish.cyou^
 ||jerseydiploma.com^
 ||jesjes.xyz^
 ||jespekvtcgfuu.website^
@@ -70072,6 +70177,7 @@ browsershots.org#@#.advert_area
 ||jrconttxvpmsz.com^
 ||jreomcxavh.in^
 ||jrfganttmofth.website^
+||jrgeqriwwfaoc.online^
 ||jrghiftjhpkdv.website^
 ||jrglthgz.com^
 ||jrhameobeihmv.space^
@@ -70184,6 +70290,7 @@ browsershots.org#@#.advert_area
 ||juajrqhbiziny.space^
 ||juanpingers.com^
 ||juausnanolbbs.space^
+||juaxcicletaas.online^
 ||jubaaa.com^
 ||jubilantsignal.com^
 ||jubileebread.com^
@@ -70490,6 +70597,7 @@ browsershots.org#@#.advert_area
 ||kahblkqxbjscd.website^
 ||kahenyptedkzt.website^
 ||kahrucmzafqan.online^
+||kahzlsujylqiqe.com^
 ||kaigaidoujin.com^
 ||kailsfrot.com^
 ||kainitsplainy.com^
@@ -70584,6 +70692,7 @@ browsershots.org#@#.advert_area
 ||kbhfgtanefcxr.website^
 ||kbhnhrkenrxcw.website^
 ||kbhskcsiawspn.store^
+||kbhssowtajqru.space^
 ||kbikfnjaprnkd.online^
 ||kbimwfgxmmefa.site^
 ||kbinrush.qpon^
@@ -70783,6 +70892,7 @@ browsershots.org#@#.advert_area
 ||keysetjamesshrugs.cyou^
 ||keywordblocks.com^
 ||keywordsconnect.com^
+||kfbo2e64uz5lucn6.cfd^
 ||kfbysoxcbleqk.space^
 ||kfcevsqyahjej.space^
 ||kfcupwsdhu.com^
@@ -70909,6 +71019,7 @@ browsershots.org#@#.advert_area
 ||killdeesolaria.com^
 ||killsremedy.com^
 ||kilojaya.com^
+||kilotonepoch.cfd^
 ||kiluckdombeya.click^
 ||kimbcmprbzjed.online^
 ||kimberlite.io^
@@ -71391,6 +71502,7 @@ browsershots.org#@#.advert_area
 ||kswcrzntkmgha.online^
 ||kswemyxcxfwuy.online^
 ||kswlplkgtovxr.site^
+||kswnirsjyppza.site^
 ||ksxkvyzhpiabi.space^
 ||ksxqznsgtwfiz.space^
 ||ksxteldtlbtss.website^
@@ -71894,6 +72006,7 @@ browsershots.org#@#.advert_area
 ||lazuliempall.com^
 ||lazyblank.pro^
 ||lbaegdiunhilf.site^
+||lbamiodcloybk.website^
 ||lbbkrsxzhoumc.space^
 ||lbbuydqzwsyek.space^
 ||lbdntfvcafqjp.online^
@@ -72071,6 +72184,7 @@ browsershots.org#@#.advert_area
 ||legiferhawking.cyou^
 ||legionsflossie.com^
 ||legitimatepowers.com^
+||leglesspunches.rest^
 ||legowirjzjpra.online^
 ||legsuicidal.com^
 ||lehmergambits.click^
@@ -72229,6 +72343,7 @@ browsershots.org#@#.advert_area
 ||lhabntmwarric.online^
 ||lhacuwpfjscds.online^
 ||lharfoeeeqsxr.site^
+||lhcrrmtttnyp.com^
 ||lhdbsmankcnuj.online^
 ||lhefuynykwed.com^
 ||lhgjmzitcbwvs.online^
@@ -72468,6 +72583,7 @@ browsershots.org#@#.advert_area
 ||liwmwijpufa.com^
 ||liwsgkgwjanzi.space^
 ||lixelrcsuiiis.site^
+||liylbxiozjhkg.online^
 ||liyzeqeyezorg.online^
 ||lizardvibrateencumbrance.com^
 ||lizasrvp.in^
@@ -72695,6 +72811,7 @@ browsershots.org#@#.advert_area
 ||lodgeastronautadore.com^
 ||lodhissmliqjs.website^
 ||loessfraised.com^
+||loevagpdznrms.online^
 ||lofcdljzqswbs.online^
 ||loflersd.com^
 ||lofnbkftlranu.site^
@@ -73084,6 +73201,7 @@ browsershots.org#@#.advert_area
 ||lvdcqcxccqwrx.site^
 ||lvdubtvqwlhfg.site^
 ||lvfcnesfvrtpr.space^
+||lvflgvaejatvu.website^
 ||lvgddhtuzdbrq.online^
 ||lvgnnvxfxmnoh.space^
 ||lvhxvualopzur.site^
@@ -73174,6 +73292,7 @@ browsershots.org#@#.advert_area
 ||lykxfzcyvrsjt.site^
 ||lylufhuxqwi.com^
 ||lymphkokumin.com^
+||lynnekahunas.cyou^
 ||lyopieifcjaqb.site^
 ||lypchoanqfwqz.site^
 ||lyqipmieqcdyt.online^
@@ -73512,6 +73631,7 @@ browsershots.org#@#.advert_area
 ||mastinstungmoreal.com^
 ||mastleven.com^
 ||mastprefixhandkerchief.com^
+||masuiceleaf.com^
 ||matanzaennia.cyou^
 ||matarseining.cfd^
 ||matawantorsalo.cfd^
@@ -73838,6 +73958,7 @@ browsershots.org#@#.advert_area
 ||messageaboderunner.com^
 ||messetcanopicclavial.cyou^
 ||messireresows.cfd^
+||messrslavy.cfd^
 ||messy-brain.com^
 ||messyadvance.com^
 ||messyhanging.com^
@@ -73993,6 +74114,7 @@ browsershots.org#@#.advert_area
 ||microad.net^
 ||microadinc.com^
 ||microhmchakobu.cyou^
+||micxicpvpfiwr.space^
 ||midairfuran.cfd^
 ||middaycataract.com^
 ||middaymishapnotice.com^
@@ -74395,10 +74517,12 @@ browsershots.org#@#.advert_area
 ||mobipromote.com^
 ||mobiright.com^
 ||mobiyield.com^
+||mobordoantefix.cfd^
 ||mobreach.com^
 ||mobshark.net^
 ||mobshipspeisesmorsure.qpon^
 ||mobtyb.com^
+||moccyxzusywn.com^
 ||mochicadermis.cyou^
 ||mochuditrothed.com^
 ||mockcustrel.qpon^
@@ -74774,6 +74898,7 @@ browsershots.org#@#.advert_area
 ||mtagnpuxbkhon.site^
 ||mtbgbthbz.com^
 ||mtburn.com^
+||mtbvmwgp3xern3j4.rest^
 ||mtdmvmzxctwtk.site^
 ||mtdutavlkpzzz.site^
 ||mtenzafvslu.com^
@@ -75014,6 +75139,7 @@ browsershots.org#@#.advert_area
 ||mxnmjvipn.com^
 ||mxnsdgojduycx.online^
 ||mxoiuuceaesfg.space^
+||mxplkedtbwlqx.site^
 ||mxptint.net^
 ||mxpucjutlugfn.site^
 ||mxqdpxzybpx.com^
@@ -75117,6 +75243,7 @@ browsershots.org#@#.advert_area
 ||mzcgpmpygdoer.site^
 ||mzcjystepddek.site^
 ||mzehuksmeanp.in^
+||mzficfzcqbito.space^
 ||mzgcaatryecyd.website^
 ||mzgeyizpftsvb.space^
 ||mzhhespozuwia.online^
@@ -75720,6 +75847,7 @@ browsershots.org#@#.advert_area
 ||nipnvemvvjleg.online^
 ||nippilyxenium.com^
 ||nippledecorated.com^
+||nippledguavina.cfd^
 ||nipponmall.online^
 ||nipponstay.lat^
 ||nippyprice.com^
@@ -75739,6 +75867,7 @@ browsershots.org#@#.advert_area
 ||nisputlkdilbu.space^
 ||nitentmousing.cfd^
 ||nitriangyrates.com^
+||nitridefrogeye.cyou^
 ||nitridslah.com^
 ||nitrilenurling.cyou^
 ||nitrilplatoon.com^
@@ -75771,6 +75900,7 @@ browsershots.org#@#.advert_area
 ||njkixvgivjaeg.online^
 ||njkmjurtegykg.space^
 ||njkoiypappleo.website^
+||njmuiimduidhf.online^
 ||njmwejmkxhtpi.site^
 ||njnnmghwvpakx.space^
 ||njomrmxziukek.site^
@@ -75824,6 +75954,7 @@ browsershots.org#@#.advert_area
 ||nlerkltdcsznn.space^
 ||nlfthbrebiuoy.online^
 ||nlglokvwajqxo.site^
+||nlgpbgc84e5mpv8o8o81goopqoy.rest^
 ||nlhdswomqdoux.site^
 ||nlhotovgeuglc.site^
 ||nlhsmlnnnhgpv.online^
@@ -76273,6 +76404,7 @@ browsershots.org#@#.advert_area
 ||ntyuisdqdckij.space^
 ||ntzgwekoefmwq.site^
 ||nu5jqpfxg4q6lg.cfd^
+||nuaakofthgxkq.online^
 ||nuancedmorosis.com^
 ||nuaooeaurlzpv.space^
 ||nubbledbalked.qpon^
@@ -76470,6 +76602,7 @@ browsershots.org#@#.advert_area
 ||nyfoipsucicjm.site^
 ||nyfthpwfvqvhn.site^
 ||nyfwoxdfhgufr.online^
+||nyfzjxtimuqwf.site^
 ||nygidnqwvcmeu.space^
 ||nyhdmzoocskr.com^
 ||nyhhwhokdnibh.online^
@@ -76492,6 +76625,7 @@ browsershots.org#@#.advert_area
 ||nyrisxpguokpu.site^
 ||nythingamglad.com^
 ||nytrng.com^
+||nytwhmcwhycxw.space^
 ||nytwwclx2zrq7y83jcn95.cfd^
 ||nyvfpgbkx.com^
 ||nyvlwjvxrmoqb.space^
@@ -76520,6 +76654,7 @@ browsershots.org#@#.advert_area
 ||nzuekqn.com^
 ||nzwecadkryhup.site^
 ||nzxepbrvqtmwn.online^
+||nzzfyleqhrrby.website^
 ||o-oo.ooo^
 ||o18.click^
 ||o18.link^
@@ -77074,6 +77209,7 @@ browsershots.org#@#.advert_area
 ||ojsjretiks.in^
 ||ojtcwvbejrxth.space^
 ||ojtuqqiohqadx.online^
+||ojvoqcmi.in^
 ||ojvzloxxhcetw.space^
 ||ojwblyznkhapl.site^
 ||ojwecrhig.com^
@@ -77145,6 +77281,7 @@ browsershots.org#@#.advert_area
 ||oleopapayas.cfd^
 ||olesservant.click^
 ||olfkqyjyetlzu.space^
+||olgttcklbfjrs.website^
 ||olgusnxobcokr.online^
 ||olhcreogha.in^
 ||olhuaebuicnfr.site^
@@ -77374,6 +77511,7 @@ browsershots.org#@#.advert_area
 ||oorydeign.rest^
 ||oosbocswffckr.website^
 ||ooscopyplaypen.click^
+||ootidbaleys.cfd^
 ||oouezduuhcwhx.space^
 ||oouutjpavsxfv.site^
 ||oouvhmoxzsevq.online^
@@ -77888,6 +78026,7 @@ browsershots.org#@#.advert_area
 ||ovruknswzigha.site^
 ||ovtbzywa.in^
 ||ovtgamosh.in^
+||ovulatediff.com^
 ||ovulemailmen.com^
 ||ovuoalywiclej.com^
 ||ovurfjpyhsidh.space^
@@ -79084,6 +79223,7 @@ browsershots.org#@#.advert_area
 ||pithylunula.cfd^
 ||pitiersvide.com^
 ||pitifulrelationship.com^
+||pitocinsvanorphean.cfd^
 ||pitofficialfollower.com^
 ||pitpitharbi.cfd^
 ||pitrisfinnack.rest^
@@ -79144,6 +79284,7 @@ browsershots.org#@#.advert_area
 ||pkdanfftxztum.space^
 ||pkfgxpgftniet.online^
 ||pkfvfrnzcposg.online^
+||pkfwljpzktpwu.space^
 ||pkjevvtqkxuqe.space^
 ||pkklaildzve.com^
 ||pkmoztgofdqqu.online^
@@ -80090,6 +80231,7 @@ browsershots.org#@#.advert_area
 ||pruertpexofjf.online^
 ||prutaozonic.cfd^
 ||prvc.io^
+||prxcfsgtfijwi.space^
 ||pryckdnodwfsb.online^
 ||prydpftqru.com^
 ||pryerssnuffed.cyou^
@@ -80726,6 +80868,7 @@ browsershots.org#@#.advert_area
 ||qfsehfsamzqxf.online^
 ||qfthkikdoahsw.space^
 ||qfukqynwbmatq.space^
+||qfvvqvxfwkfjr.website^
 ||qfxheyyfxnply.site^
 ||qfzsogrsoxiue.site^
 ||qgabsbnqjtljg.online^
@@ -80929,6 +81072,7 @@ browsershots.org#@#.advert_area
 ||qnayqnqdcuatz.space^
 ||qnbmsguogplqg.online^
 ||qnbxtbihgeifi.online^
+||qncyhluuaoorh.website^
 ||qneshqafreref.site^
 ||qnfhrgxttmget.site^
 ||qnfonjdhdpx.com^
@@ -80995,6 +81139,7 @@ browsershots.org#@#.advert_area
 ||qpcnbzqpzckag.space^
 ||qpecjovestjhj.space^
 ||qpetanezqhixk.website^
+||qpflp863bkhxfv67twvg.cfd^
 ||qpfxfxdwnuxrd.space^
 ||qpgxlzviylnko.site^
 ||qphrpxcvautxa.space^
@@ -81217,6 +81362,7 @@ browsershots.org#@#.advert_area
 ||quhmyyvtytsxl.website^
 ||quhmzpwehvvkm.space^
 ||quibavianhabits.cyou^
+||quicagitoxin.com^
 ||quickads.net^
 ||quickclover.com^
 ||quickerapparently.com^
@@ -81480,6 +81626,7 @@ browsershots.org#@#.advert_area
 ||racunn.com^
 ||radarconsultation.com^
 ||radcffbpaqwyr.space^
+||radcixop.in^
 ||radiancelongitude.com^
 ||radiancerelaysacred.com^
 ||radiancethedevice.com^
@@ -81514,6 +81661,7 @@ browsershots.org#@#.advert_area
 ||ragodafaykbsr.site^
 ||ragtagscanella.com^
 ||ragtimeknmowhay.cfd^
+||ragulyclovery.cfd^
 ||ragwortgunster.shop^
 ||ragxtlbtbehwc.website^
 ||rahikhjwtcyivf.com^
@@ -81657,6 +81805,7 @@ browsershots.org#@#.advert_area
 ||raylqxbp.com^
 ||raysatomity.cyou^
 ||rayvirtual.com^
+||raywclwwtxqws.site^
 ||rayxgenlibtcl.space^
 ||razeebisons.com^
 ||razzlylyttas.click^
@@ -81754,6 +81903,7 @@ browsershots.org#@#.advert_area
 ||rdroot.com^
 ||rdrtrk.com^
 ||rdscikovpclch.site^
+||rdseykzbckpym.space^
 ||rdsotaaivsebq.website^
 ||rdtk.io^
 ||rdtnrsjxybybd.site^
@@ -81928,6 +82078,7 @@ browsershots.org#@#.advert_area
 ||redwardanubingtewsome.cyou^
 ||redwingmagazine.com^
 ||redwudsabana.com^
+||redyebouncercuspate.cyou^
 ||reeareuvukmvo.online^
 ||reebr.com^
 ||reechopathan.com^
@@ -82482,6 +82633,7 @@ browsershots.org#@#.advert_area
 ||riesbromid.qpon^
 ||rieverscucujus.com^
 ||riffedsubpart.com^
+||riffianastelygorlin.cyou^
 ||riffianteacart.qpon^
 ||rifqdqzreowng.space^
 ||riftgrumbly.cfd^
@@ -82921,6 +83073,7 @@ browsershots.org#@#.advert_area
 ||rplerdgsaednp.website^
 ||rplinfhhmwoxh.online^
 ||rpmgxvqlivica.site^
+||rpnopvejhvrhl.site^
 ||rpnuhrsxgnhup.online^
 ||rppwvulnvdjxw.site^
 ||rpqmxkobtbydz.site^
@@ -82971,11 +83124,13 @@ browsershots.org#@#.advert_area
 ||rqwel.com^
 ||rqxvfhoiigmow.space^
 ||rqzcuqeexmjgh.site^
+||rrbiaxpbtmuou.online^
 ||rrbqvmoordsye.space^
 ||rrbresheojhst.space^
 ||rrbrmijkhpork.online^
 ||rrekpymu.in^
 ||rretmobueggyz.site^
+||rrhtosrokmrps.site^
 ||rridkfosngbvw.website^
 ||rrijuekqotlri.site^
 ||rrkvgegrywbkf.site^
@@ -83008,6 +83163,7 @@ browsershots.org#@#.advert_area
 ||rsmjlakwpekgr.site^
 ||rsmuelfxhyrbh.website^
 ||rsorkpwtboedu.website^
+||rsphfxhlmynnws.com^
 ||rsptkogqvascs.site^
 ||rsqyopssenvny.online^
 ||rsrgkzgjaoxwo.website^
@@ -83378,6 +83534,7 @@ browsershots.org#@#.advert_area
 ||rzxjwryfzkmsm.site^
 ||rzycnidbqwnjl.website^
 ||rzykqaazcqcfc.online^
+||rzynyeavnkqso.space^
 ||rzytwpkefeoyw.site^
 ||s-adzone.com^
 ||s0-greate.net^
@@ -83467,6 +83624,7 @@ browsershots.org#@#.advert_area
 ||saksbgcvrdgpv.website^
 ||sakura-traffic.com^
 ||sakyxoyes.com^
+||salaambrekkletg.cfd^
 ||saladattic.com^
 ||salamisparcher.qpon^
 ||salamus1.lol^
@@ -83507,6 +83665,7 @@ browsershots.org#@#.advert_area
 ||samhainspyboat.qpon^
 ||samianpeahen.com^
 ||samktxppegfqo.website^
+||samletfalco.com^
 ||sammierkelima.com^
 ||samogontendrybiffs.cyou^
 ||sampanhuntley.com^
@@ -83751,6 +83910,7 @@ browsershots.org#@#.advert_area
 ||scorchsorchic.com^
 ||scornfulleg.com^
 ||scornwhile.com^
+||scosxdbbwvujd.online^
 ||scotermarsoon.cyou^
 ||scotersbelock.com^
 ||scottiejethro.qpon^
@@ -83890,6 +84050,7 @@ browsershots.org#@#.advert_area
 ||seatprzwvaxqr.website^
 ||seatslaurelblemish.com^
 ||sebsivtovqmnd.website^
+||secernhuddockhalaka.cyou^
 ||sechw.com^
 ||secludefossilbummer.com^
 ||secludeunhappybungalow.com^
@@ -84361,6 +84522,7 @@ browsershots.org#@#.advert_area
 ||shprhqfnjkqf.com^
 ||shpyxmtsqnsay.space^
 ||shrewdnarrative.com^
+||shrewdywagesaflame.cfd^
 ||shrillbighearted.com^
 ||shrillyclose.com^
 ||shrillypants.com^
@@ -84535,6 +84697,7 @@ browsershots.org#@#.advert_area
 ||sitdpsxxqbfkh.site^
 ||siteoid.com^
 ||sitewithg.com^
+||siticllqzpoym.online^
 ||sitientdonnot.cyou^
 ||sitrepsoning.rest^
 ||situateddivine.com^
@@ -84680,6 +84843,7 @@ browsershots.org#@#.advert_area
 ||slajoioyhw.com^
 ||slakinskewly.qpon^
 ||slakypneumaanisil.cfd^
+||slalomsoutlook.cyou^
 ||slanderchristian.com^
 ||slanderpeaceful.com^
 ||slanohirigafn.site^
@@ -85444,6 +85608,7 @@ browsershots.org#@#.advert_area
 ||spurtershukria.com^
 ||spurtvastsummer.com^
 ||spvtwiiyefosr.online^
+||spxnhtdppihhc.website^
 ||spyabstuubnat.space^
 ||spyholeengines.rest^
 ||spylees.com^
@@ -85736,6 +85901,7 @@ browsershots.org#@#.advert_area
 ||stintreedierobtund.cyou^
 ||stionicgeodist.com^
 ||stipesmidship.click^
+||stirrastaithe.com^
 ||stisoehfehdlnv.com^
 ||stjkcxsematcz.online^
 ||stjmnallynran.online^
@@ -86311,6 +86477,7 @@ browsershots.org#@#.advert_area
 ||sxsftevgkwlam.site^
 ||sxwifqvoodcxn.space^
 ||sxxiocnjyqhxe.website^
+||sxxpfaqdgekfb.website^
 ||sxyrrjgrkwsvw.site^
 ||sxzrwvidonkqe.space^
 ||syagypntcerhx.space^
@@ -86725,6 +86892,7 @@ browsershots.org#@#.advert_area
 ||teachgallop.com^
 ||teads.tv^
 ||teadumiccdoct.website^
+||teajitters.cyou^
 ||teamspomposity.com^
 ||teapotloquat.com^
 ||tearingrustsally.com^
@@ -86765,6 +86933,7 @@ browsershots.org#@#.advert_area
 ||teewunsvdpwcs.online^
 ||tefbawbee.top^
 ||teflonmalie.com^
+||teheranblupupturn.cfd^
 ||tehseelaves.com^
 ||tehuecoethylic.cyou^
 ||teiidaepyx.cyou^
@@ -87672,6 +87841,7 @@ browsershots.org#@#.advert_area
 ||tpmedia-reactads.com^
 ||tpmienbihyqtf.space^
 ||tpmr.com^
+||tpmrnuaadxgbj.website^
 ||tpn134.com^
 ||tpnfwr2u3nykwl85kg.cfd^
 ||tpnmhqylskzlg.online^
@@ -88322,6 +88492,7 @@ browsershots.org#@#.advert_area
 ||twlbjzoilwrse.site^
 ||twmgghomevcxv.website^
 ||twpasol.com^
+||twpmgiqiqrouy.online^
 ||twrmnd.com^
 ||twsojsbhalcbn.online^
 ||twspfzmzxlcyp.website^
@@ -88400,6 +88571,7 @@ browsershots.org#@#.advert_area
 ||typical-hub.com^
 ||typicallycompoundgaunt.com^
 ||typiccor.com^
+||typiesttps.click^
 ||typisttuckerspurt.com^
 ||tyrantnosily.cyou^
 ||tyrgzyhkwwsgb.space^
@@ -88429,6 +88601,7 @@ browsershots.org#@#.advert_area
 ||tzmpctwfjdlip.online^
 ||tzmsouoqvysag.site^
 ||tznbtetcejiax.website^
+||tzngxxrcjym1pxll.rest^
 ||tznvsmuylzbfl.website^
 ||tzontlemuddy.com^
 ||tzotzilduftery.com^
@@ -88558,6 +88731,7 @@ browsershots.org#@#.advert_area
 ||ucukokdokjydj.space^
 ||ucuqtxhmdgvfr.website^
 ||ucuumhsxenzwq.online^
+||ucvcgvpiowbn.com^
 ||ucwypnemwclwd.online^
 ||ucxljxreognge.online^
 ||udbaa.com^
@@ -88577,6 +88751,7 @@ browsershots.org#@#.advert_area
 ||udmserve.net^
 ||udplgiotjursc.website^
 ||udppercfezmis.online^
+||udrnrtbwaqdug.website^
 ||udrnvsgcsjqiv.site^
 ||udsqbadxjvzanh.com^
 ||udsrvxbleatmk.site^
@@ -88652,6 +88827,7 @@ browsershots.org#@#.advert_area
 ||ufwbvcqhbvjch.space^
 ||ufwsddjbezkny.website^
 ||ufyxvgupbdcjv.website^
+||ufzjbzitkolij.online^
 ||ufzyypwinfvbh.site^
 ||ugadceetawiae.site^
 ||ugaombhsfshhw.site^
@@ -89085,6 +89261,7 @@ browsershots.org#@#.advert_area
 ||unkistoutput.qpon^
 ||unknowndeliquencydeliquencypenthouse.com^
 ||unknowndemerge.com^
+||unknownmyiases.rest^
 ||unknowpottled.cfd^
 ||unlawfuldamage.com^
 ||unlaxguttus.com^
@@ -89429,6 +89606,7 @@ browsershots.org#@#.advert_area
 ||urljofjevbddc.website^
 ||urnstallols.com^
 ||urnvloeigdtzk.site^
+||uroodallargen.cyou^
 ||urosomeentrec.qpon^
 ||urosomerevived.cyou^
 ||urosomesmilax.click^
@@ -90552,6 +90730,7 @@ browsershots.org#@#.advert_area
 ||vnyfsdmxmaugb.space^
 ||vnzuedcokblpx.site^
 ||voaeupazkqhgx.space^
+||voagjemnizoec.space^
 ||voboxeqbnjtaf.space^
 ||vobxjusuptkkh.website^
 ||vocalchillydispleased.com^
@@ -90570,6 +90749,7 @@ browsershots.org#@#.advert_area
 ||voldarinis.com^
 ||voltogruels.com^
 ||voltslanista.com^
+||volublypietic.rest^
 ||volumesundue.com^
 ||voluminous-mine.com^
 ||volumntime.com^
@@ -90749,6 +90929,7 @@ browsershots.org#@#.advert_area
 ||vtkkubfnqkqhx.site^
 ||vtktaxymfzkvt.space^
 ||vtndhqsmzwrzc.space^
+||vtobaevtvdqvp.website^
 ||vtojhgymssztr.site^
 ||vtoqtpohhrghk.online^
 ||vtpetzzcrakgq.space^
@@ -91457,6 +91638,7 @@ browsershots.org#@#.advert_area
 ||wfiutburadoho.online^
 ||wfivgvbqbbmtf.site^
 ||wfjcsraqoiwxw.online^
+||wfkfwbroqznqo.space^
 ||wfkrostokosme.space^
 ||wfktgtdck.com^
 ||wfkungbdlgkhf.space^
@@ -91665,6 +91847,7 @@ browsershots.org#@#.advert_area
 ||widtkuztxqrxe.website^
 ||wienerschumar.com^
 ||wifchqld.com^
+||wifeletmondes.rest^
 ||wifjoqpnviwlr.site^
 ||wigapvofjar.com^
 ||wigetmedia.com^
@@ -92113,6 +92296,7 @@ browsershots.org#@#.advert_area
 ||wplfigefidhrmw.com^
 ||wplgowfnbwuiz.site^
 ||wploqscswmwfj.site^
+||wpmexvppmtppo.online^
 ||wpmiqfcrmgiff.com^
 ||wpmpbatrqbvma.online^
 ||wpncdn.com^
@@ -92425,6 +92609,7 @@ browsershots.org#@#.advert_area
 ||wxnbmpishocym.online^
 ||wxngociwgiqin.online^
 ||wxqpludtkecwo.online^
+||wxrkvvonxdx.com^
 ||wxrqsfyfpkjxn.online^
 ||wxsoratqogziz.site^
 ||wxstcswyfmaji.site^
@@ -93670,6 +93855,7 @@ browsershots.org#@#.advert_area
 ||ygflrufteydpx.space^
 ||ygimtxlxvzozz.space^
 ||ygjgemkoeoafk.site^
+||ygjwzufqvgcqf.online^
 ||ygljimnilvubc.com^
 ||yglwecactpzfc.site^
 ||ygmorapru.com^
@@ -93707,6 +93893,7 @@ browsershots.org#@#.advert_area
 ||yhmoqnoouriky.online^
 ||yhnxwhgkqogsi.online^
 ||yhohlymykjtzh.website^
+||yhpkzbkzuaggl.site^
 ||yhsbgfykwmgzq.space^
 ||yhslqeecgm.com^
 ||yhumgukqhfplw.site^
@@ -93903,6 +94090,7 @@ browsershots.org#@#.advert_area
 ||ynlodkuuacugx.site^
 ||ynlucjumrddkg.website^
 ||ynmxvsficbzpe.space^
+||ynoeclxydzilx.website^
 ||ynppqrvsmwfpz.space^
 ||ynpsubtm.com^
 ||ynqcvtvnmzrtw.site^
@@ -93958,6 +94146,7 @@ browsershots.org#@#.advert_area
 ||yonicjumfru.com^
 ||yontbocardo.cfd^
 ||yoomanies.com^
+||yopdvrogkuogp.online^
 ||yopmwlcblbgqp.online^
 ||yopuademtfkwb.space^
 ||yorkvillemarketing.net^
@@ -94013,6 +94202,7 @@ browsershots.org#@#.advert_area
 ||yperitegawgaw.cfd^
 ||ypfjdasswhmzt.site^
 ||ypfrqqgjhaxqk.space^
+||ypgzkrusqqszf.online^
 ||yphenxyyazpfv.com^
 ||ypiqeucturclw.site^
 ||ypkslibcaucpf.site^
@@ -94069,6 +94259,7 @@ browsershots.org#@#.advert_area
 ||yriurcefqbxtb.site^
 ||yrixtfepqyfqx.site^
 ||yrjeagvel.com^
+||yrkchckrimnwe.site^
 ||yrkikbyasyvwb.online^
 ||yrlkmglnttcve.online^
 ||yrlovhdvzrdxs.site^
@@ -94665,6 +94856,7 @@ browsershots.org#@#.advert_area
 ||zimvlqwrtadmi.space^
 ||zincatelienee.com^
 ||zinekrtshkgkl.website^
+||zingarokokila.cfd^
 ||zingyxi.cfd^
 ||zinitelophich.com^
 ||zinnrakakurnm.online^
@@ -94870,6 +95062,7 @@ browsershots.org#@#.advert_area
 ||zoeaegyral.com^
 ||zoeajullwotj.com^
 ||zoedcholzenly.space^
+||zoewanoedplio.online^
 ||zofexiivopqiv.online^
 ||zog.link^
 ||zogaptujudlkq.site^
@@ -94933,6 +95126,7 @@ browsershots.org#@#.advert_area
 ||zpgqrz8ibtulre.cfd^
 ||zpgtcgqdycckj.online^
 ||zpiacvzcunza.in^
+||zpiqjimckcuyf.website^
 ||zpivgljegwnpr.online^
 ||zpjgofagauuku.space^
 ||zpjivmwnrhiwd.site^
@@ -102567,6 +102761,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||convert2mp3.club/dr/
 ||coolors.co/ajax/get-ads
 ||corvetteblogger.com/images/banners/
+||costco.com/rmn/
 ||covertarget.com^*_*.php
 ||creatives.livejasmin.com^
 ||cricbuzz.com/api/adverts/
@@ -106235,6 +106430,7 @@ bluewin.ch##.ads-group
 fintech.tv##.ads-img
 india.com##.ads-in-content
 freeconvert.com##.ads-in-page
+nationthailand.com##.ads-inarticle-1
 nationthailand.com##.ads-inarticle-2
 readcomicsonline.ru##.ads-large
 intechopen.com##.ads-link
@@ -106248,6 +106444,7 @@ smailpro.com##.ads-sidebar-right
 gameshub.com##.ads-slot
 batimes.com.ar##.ads-space
 lowfuelmotorsport.com##.ads-stats
+nationthailand.com##.ads-sticky-1
 freemalaysiatoday.com##.ads-tall-desktop
 wallpapers.com##.ads-unit-fts
 karryon.com.au##.ads-wrap
@@ -106430,6 +106627,7 @@ androidpolice.com,constructionreviewonline.com,cryptobriefing.com,dereeze.com,ty
 journeybytes.com,thebeaverton.com,thisisanfield.com,unfinishedman.com,vice.com,windowsreport.com##.ai-viewport-1
 anoopcnair.com,askpython.com,beckernews.com,bizpacreview.com,boxingnews24.com,browserhow.com,constructionreviewonline.com,crankers.com,hard-drive.net,journeybytes.com,maxblizz.com,net-load.com,roadaheadonline.co.za,windowslatest.com,yugatech.com##.ai_widget
 apkpure.com,apkpure.net##.aipure-button
+apkcombo.com##.ak-ad
 petitchef.com,station-drivers.com,tennistemple.com##.akcelo-wrapper
 allkpop.com##.akp2_wrap
 lingohut.com##.al-board
@@ -115531,6 +115729,8 @@ gamcore.com##li.d-md-block > a[rel]
 @@||ad.atown.jp/adserver/$domain=ad.atown.jp
 @@||ad.smartmediarep.com/NetInsight/video/smr$domain=programs.sbs.co.kr
 @@||adfurikun.jp/adfurikun/images/$~third-party
+@@||adnz.co/dmp/publisher.js$domain=finanzen.ch
+@@||adnz.co/header.js?adTagId=$domain=finanzen.ch
 @@||ads-i.org/images/ads3.jpg$~third-party
 @@||ads-twitter.com/oct.js$domain=ncsoft.jp
 @@||adsdk.microsoft.com/ast/ast.js$script,domain=prisjakt.no
@@ -117362,6 +117562,7 @@ hotosena.com,kurukura.jp,nobico.php.co.jp,healthyplace.com,qlife.jp,wiki.yjsnpi.
 chip.de,gamesworld.de,fnn.jp##.Ad
 medipalette.lotte.co.jp,genxy-net.com,m.price.com.hk,otakuma.net,nikkan-gendai.com,m.hellporno.com,topics.smt.docomo.ne.jp,rank-king.jp,kun.uz,m.lenta.ru,m.aydin24haber.com,m.xcum.com,m.alphaporno.com,m.yourlust.com,m.3movs.com,m.sexu.com##body .banner
 sp.manga.nicovideo.jp##div[style^="--ads-width:"]
+123telugu.com##.elementor-widget-html:has(> div[style^="width:"] > ins.adsbygoogle)
 milfnut-com.nproxy.org##+js(abort-current-script, document.querySelectorAll, superPOP)
 milfnut-com.nproxy.org##.rtsc-sponsored-card
 nullpoantenna.com,matomeantena.com##body > footer ~ div[class*="-"]:not([id]):has(> span[onclick])
@@ -117483,7 +117684,7 @@ russiatoday.ru##.sparrow-banner
 dengekionline.com##div[class$="_headerBannerForSp"]
 dengekionline.com##div[class$="_pickUpBannerForSp"]
 memo.wiki##div[style="width:300px; height:250px; "]
-erogamescape.dyndns.org##div[id^="mobile_ad_"]
+erogamescape.org##.mobile-ad-slot
 2dfan.com##.nexus-banner-ad
 jorudan.co.jp##a[id^="bnr_"]
 op.gg###pubg-m-leaderboard-top
@@ -126011,6 +126212,7 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_mobile
 /snowplow.js
 /snowplow/*$script
 /snowplow_$script
+/social-pixels-adobe.min.js
 /social_tracking.js
 /socialTracking.js
 /socialtracking.min.js
@@ -127263,7 +127465,6 @@ omni.soundestlink.com$image
 ||admediasales.com^
 ||admetrics.events^
 ||adnext.co^
-||adnz.co^
 ||adrsbl.io^
 ||adrtx.net^
 ||adscore.com^
@@ -128085,6 +128286,7 @@ omni.soundestlink.com$image
 ||betarget.com^$third-party
 ||betsmart.media^$third-party
 ||bettermeter.com^$third-party
+||betterstack.net^$third-party
 ||beusable.net^$third-party
 ||bfoleyinteractive.com^$third-party
 ||bgpng.me^$third-party
@@ -131724,6 +131926,7 @@ omni.soundestlink.com$image
 ||indscout.com^
 ||infamousstream.com^
 ||infinityhedge.com^
+||infoanalysts.com^
 ||informalbook.com^
 ||infrafood.com^
 ||inkcarts.net^
@@ -131768,6 +131971,7 @@ omni.soundestlink.com$image
 ||jewelryforest.com^
 ||jewelrysprings.com^
 ||jigsawlucky.com^
+||jobcompass.net^
 ||joblessdrum.com^
 ||jobmist.com^
 ||joshpaintings.com^
@@ -133215,6 +133419,7 @@ omni.soundestlink.com$image
 ||vanlifehunt.com^
 ||vastmillions.com^
 ||vectorshirt.com^
+||veggiecrypt.com^
 ||velvetquasar.com^
 ||vengefulgrass.com^
 ||venomousvessel.com^
@@ -133296,6 +133501,7 @@ omni.soundestlink.com$image
 ||wellbeingforce.com^
 ||wellgroomedapparel.com^
 ||wellgroomedhydrant.com^
+||wellscopy.com^
 ||westsideglobe.com^
 ||whimsicalcanyon.com^
 ||whimsicalgrove.com^
@@ -133309,6 +133515,7 @@ omni.soundestlink.com$image
 ||whisperingcrib.com^
 ||whisperingsummit.com^
 ||whispermeeting.com^
+||wholecustomer.com^
 ||wholepagecache.com^
 ||whollycows.com^
 ||whoogled.com^
@@ -133340,6 +133547,7 @@ omni.soundestlink.com$image
 ||wittyshack.com^
 ||wizardbuck.com^
 ||wizardstrategy.com^
+||wokenwords.com^
 ||wondermakings.com^
 ||woodstockcustom.com^
 ||woofweather.com^
@@ -134507,9 +134715,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||ade.googlesyndication.com^
 ||adfox.yandex.ru^
 ||adlog.com.com^
-||adnz.co/api/ws-events-sink/
-||adnz.co/dmp/publisher.js
-||adnz.co/header.js
 ||adobedc.net/collector/
 ||adora-cdn.com/adora-start.js
 ||ads-tracking.beop.io^
@@ -136199,6 +136404,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||m.clear.link/cpr/external/track
 ||m.stripe.com^$third-party,domain=~stripe.network
 ||ma.logsss.com^
+||maestro-ue1.tps.dv.tech^
 ||magento-recs-sdk.adobe.net^
 ||magic.prism.gg^
 ||magnify.net/decor/track/
@@ -136516,6 +136722,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||paypalobjects.com^*/pixel.gif
 ||pbd.yahoo.com/data/analytics
 ||pbjs-stream.bydata.com^
+||pbs.yahoo.com/setuid
 ||pc161021.com/scripts/noui/eventlogger.js
 ||pc161021.com/scripts/noui/StatProvider.js
 ||pcapredict.com/js/sensor.js
@@ -138033,7 +138240,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||ablida.net^$third-party
 ||adc-srv.net/retargeting.php
 ||adm24.de/hp_counter/$third-party
-||adnz.co/semantiq/semantiq.js
 ||advantage.digitalsunray.com^
 ||aftonbladet.se/trafikfonden/
 ||agitos.de/content/track?
@@ -180445,8 +180651,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 @@||heatmap.it^$domain=heatmap.com|heatmap.it|heatmap.me|heatmap.org
 @@||komas19.xyz/cdn-cgi/apps/$script,~third-party
 @@||adconsole.ch/api/ws-businessclick/*/data.json$domain=finanzen.ch
-@@||adnz.co/dmp/publisher.js$domain=finanzen.ch
-@@||adnz.co/header.js?adTagId=$domain=finanzen.ch
 @@||analytics.edgekey.net/html5/akamaihtml5-min.js$domain=br.de
 @@||apps.derstandard.at^*/TrackingCookieCheck?$subdocument
 @@||aticdn.net/piano-analytics.js$domain=stuttgarter-nachrichten.de
@@ -180765,7 +180969,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||1.14.181.139^
 ||1.15.82.253^
 ||1.55.243.196^
-||1.70.76.126^
 ||1.94.146.36^
 ||1.95.51.146^
 ||101.126.11.168^
@@ -180797,12 +181000,13 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||103.146.11.58^
 ||103.152.141.10^
 ||103.153.68.126^
+||103.159.152.118^
 ||103.163.119.220^
 ||103.164.117.74^
 ||103.164.200.170^
 ||103.168.67.55^
 ||103.172.186.178^
-||103.180.241.200^
+||103.172.186.179^
 ||103.203.210.102^
 ||103.206.139.61^
 ||103.209.184.118^
@@ -180839,11 +181043,12 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||103.96.96.35^
 ||104.199.248.167^
 ||104.219.248.200^
+||105.112.83.93^
+||105.184.220.67^
 ||105.184.76.156^
 ||105.186.153.86^
-||105.186.99.58^
-||105.225.20.100^
-||105.225.25.139^
+||105.186.224.239^
+||105.225.31.228^
 ||106.12.47.232^
 ||106.125.208.168^
 ||106.14.58.169^
@@ -180852,10 +181057,10 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||106.254.250.98^
 ||106.54.220.107^
 ||107.172.10.154^
+||107.172.31.19^
 ||107.180.89.159^
 ||107.198.40.184^
 ||108.165.95.35^
-||108.170.136.155^
 ||108.59.0.53^
 ||108.61.166.232^
 ||109.108.84.121^
@@ -180868,7 +181073,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||109.238.86.134^
 ||109.245.220.229^
 ||109.25.123.70^
-||109.61.126.95^
 ||109.69.79.44^
 ||109.73.242.146^
 ||109.74.204.206^
@@ -180876,7 +181080,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||110.173.53.101^
 ||110.173.53.99^
 ||110.227.197.204^
-||110.39.41.202^
 ||110.4.13.252^
 ||110.74.207.194^
 ||111.10.204.102^
@@ -180900,21 +181103,19 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||112.232.89.240^
 ||112.237.57.115^
 ||112.239.103.107^
+||112.239.96.38^
 ||112.242.5.192^
-||112.248.106.241^
+||112.248.188.97^
 ||112.249.195.135^
-||112.250.137.138^
 ||112.251.226.238^
-||112.31.189.32^
 ||112.4.110.22^
 ||112.4.110.42^
 ||112.44.253.35^
-||112.93.136.234^
 ||112.93.139.214^
 ||112.93.139.223^
 ||113.160.251.236^
 ||113.211.52.248^
-||113.230.219.81^
+||113.229.109.66^
 ||113.235.15.208^
 ||113.250.188.15^
 ||113.254.36.153^
@@ -180939,19 +181140,30 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||115.49.208.130^
 ||115.49.225.181^
 ||115.49.74.162^
+||115.54.132.20^
+||115.54.159.84^
+||115.54.167.40^
 ||115.55.11.46^
+||115.55.129.249^
 ||115.55.197.29^
+||115.55.199.117^
 ||115.55.224.61^
 ||115.55.233.22^
 ||115.55.4.96^
+||115.55.8.131^
 ||115.56.147.104^
 ||115.56.183.249^
-||115.56.5.175^
 ||115.57.13.189^
-||115.57.81.115^
+||115.57.214.244^
+||115.57.248.76^
+||115.57.252.146^
+||115.57.82.193^
 ||115.57.86.231^
+||115.58.85.187^
 ||115.58.93.162^
-||115.62.162.70^
+||115.63.247.87^
+||115.63.55.8^
+||115.63.83.87^
 ||116.136.142.2^
 ||116.138.240.235^
 ||116.139.224.103^
@@ -180962,11 +181174,13 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||116.90.225.193^
 ||116.90.236.250^
 ||117.102.100.74^
+||117.131.92.150^
 ||117.157.17.194^
 ||117.215.129.223^
 ||117.24.142.36^
 ||117.240.155.245^
 ||117.247.101.63^
+||117.26.83.204^
 ||117.40.43.52^
 ||117.72.112.223^
 ||117.72.125.206^
@@ -180989,16 +181203,18 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||118.71.250.6^
 ||118.89.79.131^
 ||118.97.222.219^
+||119.116.235.217^
+||119.116.38.175^
 ||119.117.184.79^
 ||119.15.92.78^
 ||119.162.164.119^
 ||119.18.145.147^
 ||119.180.52.5^
-||119.185.177.157^
 ||119.186.157.0^
 ||119.187.216.31^
+||119.190.166.143^
 ||119.193.158.215^
-||119.206.216.132^
+||119.252.167.172^
 ||119.5.212.212^
 ||119.73.207.206^
 ||119.91.141.214^
@@ -181016,26 +181232,26 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||120.28.193.143^
 ||120.28.194.204^
 ||120.28.195.245^
+||120.28.199.24^
 ||120.28.81.136^
 ||120.28.81.99^
 ||120.29.153.123^
 ||120.46.197.246^
+||120.48.157.181^
 ||120.48.28.246^
 ||120.50.10.30^
 ||120.7.165.244^
 ||120.76.202.116^
 ||120.79.64.164^
-||120.84.214.146^
 ||120.84.214.206^
 ||120.84.214.30^
-||120.84.215.128^
 ||120fps.pages.dev^
 ||121.101.129.212^
 ||121.101.79.178^
 ||121.184.128.134^
-||121.202.114.215^
 ||121.202.153.132^
 ||121.202.196.93^
+||121.202.204.227^
 ||121.202.208.107^
 ||121.202.208.193^
 ||121.202.208.237^
@@ -181043,10 +181259,10 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||121.202.209.46^
 ||121.202.211.217^
 ||121.205.253.149^
+||121.231.116.53^
 ||121.231.168.146^
 ||121.36.206.152^
 ||121.43.104.75^
-||121.43.62.98^
 ||122.156.143.62^
 ||122.165.240.3^
 ||122.170.110.131^
@@ -181054,39 +181270,36 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||122.179.136.112^
 ||122.195.50.10^
 ||122.201.25.95^
-||122.241.71.40^
 ||123.10.159.49^
+||123.10.233.108^
 ||123.11.179.53^
 ||123.11.77.85^
 ||123.11.96.19^
 ||123.117.136.97^
-||123.12.22.133^
+||123.12.223.163^
+||123.12.225.199^
 ||123.12.45.194^
-||123.129.7.76^
-||123.14.237.177^
+||123.130.157.96^
+||123.130.184.164^
+||123.14.113.119^
 ||123.14.248.70^
 ||123.143.141.75^
 ||123.144.203.40^
-||123.148.140.79^
+||123.144.32.63^
+||123.144.86.86^
 ||123.154.117.134^
 ||123.173.87.86^
-||123.200.12.186^
 ||123.200.25.54^
 ||123.232.43.185^
 ||123.233.80.134^
 ||123.235.221.199^
 ||123.249.20.250^
-||123.252.19.235^
-||123.5.139.42^
 ||123.5.141.117^
-||123.5.159.181^
 ||123.53.111.112^
 ||123.57.153.206^
 ||123.57.30.209^
 ||123.57.51.183^
-||123.8.43.58^
 ||123.8.43.80^
-||123.9.104.131^
 ||123.ywxww.net^
 ||124.123.123.15^
 ||124.132.206.209^
@@ -181103,14 +181316,14 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||125.246.120.7^
 ||125.253.125.72^
 ||125.40.139.185^
-||125.41.187.173^
+||125.40.153.21^
+||125.41.142.132^
+||125.41.224.206^
 ||125.42.123.116^
-||125.42.234.179^
 ||125.43.0.120^
-||125.43.102.58^
-||125.43.36.217^
 ||125.44.41.155^
-||125.45.58.162^
+||125.45.11.9^
+||125.45.63.55^
 ||125.46.146.241^
 ||125.47.115.68^
 ||125.47.76.138^
@@ -181137,24 +181350,22 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||136.228.163.150^
 ||136.233.149.66^
 ||137.175.205.63^
-||137.175.75.11^
 ||137.184.6.122^
 ||137.23.39.229^
 ||138.219.58.34^
+||138.255.178.214^
 ||138.36.2.110^
+||139.162.53.175^
 ||139.198.15.223^
 ||139.224.67.151^
 ||139.255.97.116^
-||139.28.241.188^
 ||139.9.143.101^
-||14-0-204-188.static.pccw-hkt.com^
 ||14.0.204.188^
 ||14.161.46.166^
 ||14.224.205.246^
 ||14.43.135.208^
 ||14.43.213.194^
 ||140.238.229.80^
-||140.255.227.0^
 ||140.99.130.228^
 ||141.11.154.61^
 ||141.134.214.217^
@@ -181180,6 +181391,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||146.255.245.170^
 ||146.66.163.195^
 ||148.113.205.94^
+||149.104.111.81^
 ||149.104.66.151^
 ||149.245.193.89^
 ||149.245.193.90^
@@ -181191,10 +181403,8 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||150.136.246.12^
 ||150.158.25.244^
 ||150.241.247.242^
-||150.251.112.81^
 ||150.95.27.35^
 ||151.236.247.230^
-||151.237.28.235^
 ||151.237.4.20^
 ||151.242.30.165^
 ||151.243.213.79^
@@ -181205,17 +181415,18 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||153.152.44.153^
 ||153.37.77.156^
 ||154.126.178.16^
+||154.126.184.240^
 ||154.126.186.59^
-||154.197.69.21^
 ||154.198.53.169^
 ||154.198.53.195^
 ||154.205.145.179^
 ||154.217.234.59^
+||154.219.116.232^
+||154.23.48.242^
 ||154.73.64.24^
 ||154.8.235.121^
 ||154.83.85.63^
 ||154.84.212.18^
-||155.133.196.229^
 ||155.2.213.252^
 ||156.200.99.139^
 ||156.225.17.60^
@@ -181224,12 +181435,10 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||157.10.63.251^
 ||157.185.170.200^
 ||158.255.83.182^
-||158.255.83.207^
 ||159.112.131.165^
 ||159.112.183.71^
 ||159.195.197.231^
 ||159.196.83.155^
-||159.250.122.151^
 ||16.5.7.221^
 ||160.119.71.11^
 ||160.119.71.127^
@@ -181242,34 +181451,34 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||162.215.130.152^
 ||162.215.218.82^
 ||162.215.218.94^
-||163.142.77.230^
 ||163.142.78.89^
 ||163.142.79.138^
 ||163.142.84.146^
 ||163.142.92.161^
 ||163.142.92.254^
 ||163.142.94.214^
-||163.142.95.130^
 ||163.142.95.75^
 ||163.61.110.196^
 ||164.160.41.10^
 ||164.163.210.178^
 ||164.90.210.228^
 ||165.154.184.75^
+||165.255.33.29^
+||165.90.35.54^
 ||166.147.146.187^
 ||167.250.193.253^
-||167.99.220.84^
 ||168.110.45.233^
 ||168.121.168.84^
 ||168.138.147.21^
 ||168.138.162.78^
 ||168.220.248.106^
 ||168.232.158.148^
+||170.210.81.101^
 ||170.55.7.234^
 ||170.9.229.138^
 ||171.108.183.229^
-||171.14.88.195^
 ||171.213.198.97^
+||171.216.89.27^
 ||1717.1000uc.com^
 ||172.85.143.74^
 ||173.175.93.47^
@@ -181280,6 +181489,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||174.71.237.86^
 ||175.100.42.26^
 ||175.101.31.92^
+||175.147.22.230^
 ||175.154.118.204^
 ||175.27.227.221^
 ||175.30.143.89^
@@ -181288,6 +181498,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||176.106.241.72^
 ||176.114.144.145^
 ||176.12.6.42^
+||176.120.203.230^
 ||176.122.28.26^
 ||176.193.149.215^
 ||176.194.109.14^
@@ -181301,6 +181512,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||177.247.15.185^
 ||178.131.95.168^
 ||178.151.143.2^
+||178.151.163.54^
 ||178.151.34.26^
 ||178.158.238.2^
 ||178.165.79.24^
@@ -181309,9 +181521,10 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||178.183.208.134^
 ||178.198.246.24^
 ||178.210.214.48^
-||178.211.135.170^
 ||178.236.240.142^
 ||178.248.3.202.ll.sta.mana.pf^
+||178.34.182.186^
+||178.34.183.162^
 ||178.48.13.117^
 ||178.61.160.6^
 ||179.189.254.54^
@@ -181320,7 +181533,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||179.63.168.2^
 ||18.139.222.223^
 ||180.149.198.22^
-||180.149.219.213^
 ||180.157.11.49^
 ||180.165.28.32^
 ||180.191.17.154^
@@ -181349,26 +181561,22 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||181.94.245.254^
 ||182.109.0.22^
 ||182.112.235.98^
-||182.113.205.233^
 ||182.114.35.45^
+||182.116.53.90^
+||182.116.55.147^
+||182.117.160.27^
+||182.117.27.69^
 ||182.117.70.56^
-||182.117.77.250^
-||182.121.182.243^
 ||182.121.205.242^
-||182.121.251.169^
 ||182.121.40.184^
 ||182.121.82.159^
+||182.124.154.18^
 ||182.126.114.123^
-||182.126.178.163^
-||182.127.155.172^
-||182.127.167.8^
-||182.127.36.217^
+||182.127.124.144^
 ||182.127.71.149^
 ||182.160.102.188^
-||182.160.116.52^
 ||182.163.114.232^
 ||182.235.148.10^
-||182.253.205.236^
 ||182.52.51.239^
 ||182.54.141.236^
 ||182.61.146.73^
@@ -181377,10 +181585,11 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||183.102.83.247^
 ||183.108.106.18^
 ||183.12.167.236^
+||183.13.136.85^
+||183.150.16.146^
 ||183.151.49.156^
 ||183.191.26.238^
 ||183.30.204.187^
-||183.35.50.253^
 ||183.60.226.2^
 ||184.174.20.150^
 ||184.185.30.182^
@@ -181393,10 +181602,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||185.162.140.233^
 ||185.166.91.145^
 ||185.168.227.130^
-||185.189.0.130^
-||185.189.0.131^
-||185.189.0.132^
-||185.189.0.133^
 ||185.190.20.228^
 ||185.191.89.108^
 ||185.191.89.120^
@@ -181407,8 +181612,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||185.221.64.112^
 ||185.224.107.4^
 ||185.226.92.150^
-||185.226.93.242^
-||185.227.110.241^
 ||185.23.192.224^
 ||185.236.25.206^
 ||185.236.46.120^
@@ -181419,19 +181622,18 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||185.43.16.137^
 ||185.43.17.123^
 ||185.43.45.171^
-||185.60.107.150^
 ||185.61.246.225^
+||185.71.233.23^
 ||185.71.69.198^
-||185.82.111.99^
 ||185.82.165.26^
 ||185.9.139.102^
 ||185.99.135.134^
 ||185.99.255.71^
 ||186.121.214.218^
 ||186.149.204.14^
+||186.154.93.81^
 ||186.235.86.129^
 ||186.4.222.76^
-||186.42.98.2^
 ||186.87.82.140^
 ||187.247.242.34^
 ||188.0.131.200^
@@ -181451,7 +181653,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||188.72.6.218^
 ||188.82.127.68^
 ||188.95.148.167^
-||188.95.186.50^
 ||189.3.141.243^
 ||190.104.195.210^
 ||190.108.63.242^
@@ -181481,7 +181682,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||193.106.58.174^
 ||193.109.44.54^
 ||193.135.9.84^
-||193.165.245.46^
 ||193.169.209.115^
 ||193.178.158.107^
 ||193.178.158.57^
@@ -181494,17 +181694,18 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||193.90.12.80^
 ||194.135.230.86^
 ||194.163.160.105^
+||194.183.186.164^
+||194.187.151.189^
 ||194.67.87.75^
 ||195.103.203.106^
 ||195.158.90.40^
 ||195.19.9.239^
 ||195.250.173.158^
+||195.26.97.59^
 ||195.34.102.234^
 ||195.34.91.22^
 ||195.95.253.86^
-||196.189.130.28^
-||196.189.98.110^
-||196.191.102.114^
+||196.219.119.42^
 ||196.251.102.157^
 ||196.251.102.210^
 ||196.251.107.48^
@@ -181514,7 +181715,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||197.232.133.112^
 ||197.255.229.88^
 ||197.91.184.99^
-||198.2.85.207^
 ||198.23.187.151^
 ||198.91.87.184^
 ||1wvfp73huh.ufs.sh^
@@ -181525,25 +181725,25 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||2.26.150.12^
 ||2.26.252.209^
 ||2.54.83.40^
-||2.54.85.90^
 ||2.54.89.92^
 ||2.55.81.169^
 ||2.56.10.3^
 ||2.57.122.121^
 ||2.58.153.113^
+||200.115.102.16^
 ||200.29.120.130^
 ||200.54.221.234^
 ||200.61.163.235^
 ||200.69.219.25^
 ||200.72.199.203^
+||201.110.91.207^
 ||201.182.25.51^
 ||201.184.231.250^
 ||201.220.141.110^
+||201.7.16.225^
 ||201.73.82.226^
 ||201.94.181.7^
-||201.98.176.195^
 ||202.105.196.30^
-||202.110.2.212^
 ||202.129.16.172^
 ||202.131.234.26^
 ||202.131.244.202^
@@ -181553,7 +181753,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||202.3.248.178^
 ||202.3.248.179^
 ||202.4.101.78^
-||202.40.178.226^
 ||202.40.178.238^
 ||202.57.39.2^
 ||202.57.43.234^
@@ -181616,7 +181815,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||212.18.223.229^
 ||212.200.106.94^
 ||212.224.107.246^
-||212.27.26.206^
 ||212.3.211.157^
 ||212.68.34.150^
 ||212.70.156.70^
@@ -181626,10 +181824,9 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||212.98.186.8^
 ||213.155.192.139^
 ||213.47.243.57^
-||213.6.101.83^
+||213.5.194.56^
 ||213.6.196.230^
 ||213.6.74.138^
-||213.65.17.92^
 ||213.66.200.91^
 ||213.87.112.128^
 ||213.91.204.178^
@@ -181645,65 +181842,64 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||216.36.108.30^
 ||216.68.111.142^
 ||217.115.212.126^
+||217.150.78.122^
 ||217.154.79.223^
 ||217.218.235.202^
 ||217.24.176.168^
 ||217.64.96.209^
+||217.65.15.51^
 ||217.8.202.174^
 ||217.92.214.15^
 ||218.155.74.6^
-||218.166.211.128^
 ||218.200.94.63^
 ||218.24.16.24^
 ||218.29.16.163^
 ||218.3.160.34^
+||218.91.101.231^
 ||219.155.92.176^
-||219.156.57.245^
 ||219.156.99.46^
 ||219.157.6.50^
 ||220.161.173.189^
 ||220.180.99.71^
 ||220.198.113.79^
 ||220.198.114.83^
-||220.198.115.135^
 ||220.245.186.23^
 ||220.246.34.66^
 ||221.0.122.160^
 ||221.10.233.217^
 ||221.13.242.127^
-||221.14.169.149^
 ||221.143.49.222^
-||221.15.173.151^
-||221.15.176.33^
+||221.15.12.19^
 ||221.15.187.235^
 ||221.15.3.222^
 ||221.159.106.187^
 ||221.194.100.170^
+||221.202.211.82^
 ||221.228.163.60^
 ||222.127.170.183^
 ||222.127.49.161^
 ||222.127.55.224^
 ||222.127.55.82^
 ||222.127.60.98^
+||222.127.71.33^
 ||222.127.73.15^
 ||222.134.163.213^
 ||222.137.112.167^
 ||222.137.212.63^
 ||222.137.231.185^
+||222.138.100.65^
+||222.138.118.71^
 ||222.138.214.140^
-||222.140.156.220^
 ||222.140.196.231^
 ||222.140.229.91^
 ||222.140.3.225^
-||222.141.105.218^
 ||222.141.106.224^
-||222.141.134.219^
 ||222.141.73.21^
+||222.141.75.162^
 ||222.142.210.129^
 ||222.142.242.250^
 ||222.142.245.235^
 ||222.154.246.166^
-||222.211.138.174^
 ||222.239.87.50^
 ||222.252.31.94^
 ||223.82.83.143^
@@ -181716,24 +181912,20 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||23.95.235.9^
 ||24.234.159.5^
 ||26usdm.oss-cn-beijing.aliyuncs.com^
+||27.109.206.127^
 ||27.14.215.22^
-||27.147.155.130^
-||27.147.210.218^
+||27.153.130.126^
 ||27.159.154.179^
-||27.192.27.199^
-||27.194.244.22^
 ||27.197.138.233^
 ||27.202.22.211^
-||27.202.247.35^
 ||27.204.192.245^
 ||27.207.145.185^
-||27.207.241.85^
-||27.215.120.216^
 ||27.215.139.50^
 ||27.215.178.124^
 ||27.215.183.208^
 ||27.215.215.184^
 ||27.219.46.233^
+||27.37.100.12^
 ||27.37.100.151^
 ||27.37.101.42^
 ||27.37.102.232^
@@ -181742,10 +181934,8 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||27.37.224.236^
 ||27.37.228.171^
 ||27.44.144.131^
-||27.44.145.129^
 ||27.44.145.207^
 ||27.44.145.246^
-||27.44.145.68^
 ||27.44.147.155^
 ||2cfc0222.salamanderprocessing.pages.dev^
 ||2glossy.com^
@@ -181759,7 +181949,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||31.220.3.140^
 ||31.47.103.116^
 ||31.47.103.52^
-||31.7.149.228^
 ||31.76.240.150^
 ||32.219.189.94^
 ||34.45.47.180^
@@ -181767,7 +181956,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||35.75.68.158^
 ||36.110.15.211^
 ||36.133.235.214^
-||36.138.125.70^
 ||36.138.222.181^
 ||36.151.149.193^
 ||36.158.34.122^
@@ -181786,10 +181974,10 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||36.89.21.251^
 ||36.89.252.178^
 ||36.89.62.19^
-||36.91.77.59^
 ||36.92.110.187^
 ||36.92.24.250^
 ||36.92.68.241^
+||36.93.2.29^
 ||36.95.137.155^
 ||36.95.77.138^
 ||37.142.77.163^
@@ -181799,6 +181987,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||37.192.40.240^
 ||37.193.132.190^
 ||37.220.123.125^
+||37.233.63.185^
 ||37.252.66.188^
 ||37.252.69.10^
 ||37.255.210.242^
@@ -181807,7 +181996,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||37.34.230.9^
 ||37.57.33.51^
 ||38.137.249.60^
-||38.137.250.91^
 ||38.146.27.191^
 ||38.22.91.171^
 ||38.52.188.4^
@@ -181815,24 +182003,24 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||38.55.133.230^
 ||38.60.217.4^
 ||38.60.91.248^
-||38.87.116.168^
 ||38.9.96.215^
 ||38.97.254.48^
 ||38.97.254.54^
 ||39.100.33.142^
 ||39.105.223.127^
-||39.61.147.249^
+||39.59.18.9^
 ||39.63.152.212^
 ||39.64.165.57^
 ||39.65.51.231^
 ||39.67.164.169^
+||39.74.152.155^
 ||39.77.48.16^
 ||39.77.70.183^
 ||39.81.176.9^
 ||39.82.101.153^
-||39.96.78.162^
+||39.90.145.114^
+||39.97.246.227^
 ||41.160.234.219^
-||41.190.69.6^
 ||41.215.23.222^
 ||41.219.187.180^
 ||41.32.249.165^
@@ -181845,19 +182033,19 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||42.224.171.92^
 ||42.224.176.15^
 ||42.224.5.65^
-||42.225.229.142^
+||42.227.153.14^
+||42.227.185.2^
+||42.227.185.233^
 ||42.227.204.151^
-||42.228.219.50^
-||42.228.247.211^
+||42.228.190.132^
 ||42.231.104.48^
 ||42.232.101.62^
-||42.234.235.109^
 ||42.234.97.222^
 ||42.237.19.44^
 ||42.238.112.3^
+||42.239.109.217^
 ||42.239.227.76^
 ||42.243.140.139^
-||42.5.65.101^
 ||42.52.12.70^
 ||42.53.124.21^
 ||42.55.59.162^
@@ -181880,11 +182068,10 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||43.254.30.204^
 ||43.255.216.26^
 ||44.208.147.17^
-||45.115.254.68^
+||45.112.126.123^
 ||45.115.254.91^
 ||45.115.26.22^
 ||45.115.26.32^
-||45.116.68.70^
 ||45.117.179.48^
 ||45.118.79.103^
 ||45.125.44.137^
@@ -181892,11 +182079,8 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||45.129.231.1^
 ||45.130.191.2^
 ||45.135.118.214^
-||45.146.90.223^
 ||45.148.10.183^
 ||45.152.202.189^
-||45.175.20.164^
-||45.198.224.34^
 ||45.225.135.18^
 ||45.227.253.132^
 ||45.234.234.14^
@@ -181906,17 +182090,14 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||45.76.122.186^
 ||45.77.254.180^
 ||45.90.81.2^
-||45.94.216.49^
+||46.100.5.27^
 ||46.151.182.129^
 ||46.151.182.18^
 ||46.151.182.208^
 ||46.151.56.42^
 ||46.163.184.136^
 ||46.171.144.226^
-||46.175.139.20^
-||46.183.222.49^
 ||46.19.140.50^
-||46.201.86.77^
 ||46.209.88.218^
 ||46.231.35.22^
 ||46.250.54.75^
@@ -181926,7 +182107,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||47.104.31.7^
 ||47.104.96.89^
 ||47.105.36.109^
-||47.105.74.195^
 ||47.109.104.63^
 ||47.115.37.164^
 ||47.120.32.72^
@@ -181975,6 +182155,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||47.84.24.42^
 ||47.84.3.158^
 ||47.84.33.221^
+||47.86.176.78^
 ||47.89.173.214^
 ||47.95.226.208^
 ||47.95.246.31^
@@ -182004,19 +182185,13 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||51.79.124.111^
 ||58.145.168.170^
 ||58.211.144.243^
-||58.255.41.175^
-||58.47.121.168^
+||58.255.42.33^
 ||58.49.210.250^
 ||58.87.89.59^
 ||58.98.230.152^
-||59.103.116.83^
 ||59.110.9.189^
-||59.96.139.48^
-||59.96.139.80^
-||59.96.140.45^
-||59.96.142.115^
-||59.96.143.12^
-||59.97.249.254^
+||59.28.177.179^
+||60.184.88.72^
 ||60.205.123.96^
 ||60.205.138.103^
 ||60.22.23.50^
@@ -182026,11 +182201,12 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||61.163.148.50^
 ||61.183.16.127^
 ||61.244.254.110^
+||61.52.107.168^
 ||61.52.150.154^
-||61.52.159.9^
-||61.52.42.150^
-||61.53.126.37^
-||61.73.163.19^
+||61.52.45.230^
+||61.53.135.96^
+||61.53.237.27^
+||62.122.96.124^
 ||62.162.113.34^
 ||62.162.141.194^
 ||62.197.62.195^
@@ -182042,7 +182218,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||62.60.226.31^
 ||62.87.151.53^
 ||62.94.13.193^
-||63.245.153.41^
 ||64.224.17.115^
 ||64.234.95.70^
 ||64.89.160.97^
@@ -182058,6 +182233,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||66.185.26.66^
 ||66.205.237.130^
 ||66.205.238.168^
+||66.212.187.209^
 ||66.39.79.68^
 ||66.71.242.67^
 ||66.71.242.68^
@@ -182101,12 +182277,14 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||77.90.185.224^
 ||77.90.27.241^
 ||77.90.60.220^
+||78.11.94.15^
 ||78.111.82.210^
 ||78.128.114.166^
 ||78.139.112.74^
 ||78.25.143.77^
 ||78.26.180.129^
 ||78.26.81.99^
+||78.30.244.228^
 ||78.36.11.185^
 ||78.44.199.50^
 ||78.63.149.52^
@@ -182115,25 +182293,25 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||79.0.5.138^
 ||79.1.229.42^
 ||79.162.206.82^
-||79.23.111.101^
 ||8.131.63.6^
-||8.133.225.94^
 ||8.134.132.94^
 ||8.135.46.127^
 ||8.138.112.168^
-||8.138.96.41^
 ||8.146.227.247^
 ||8.152.203.130^
 ||8.152.204.130^
 ||8.153.207.91^
 ||8.155.57.226^
+||8.163.15.89^
 ||8.166.135.58^
 ||8.210.131.228^
+||8.210.133.68^
 ||8.210.225.250^
 ||8.210.29.213^
 ||8.210.4.193^
 ||8.211.181.202^
 ||8.217.107.144^
+||8.217.134.55^
 ||8.217.220.151^
 ||8.218.171.146^
 ||8.219.13.67^
@@ -182153,7 +182331,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||8.222.199.148^
 ||8.222.247.229^
 ||80.11.205.254^
-||80.11.25.16^
 ||80.11.36.4^
 ||80.110.37.104^
 ||80.14.38.66^
@@ -182202,9 +182379,9 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||83.228.109.209^
 ||83.233.104.113^
 ||83.254.72.203^
-||84.15.155.121^
 ||84.17.248.14^
 ||84.200.33.163^
+||84.236.147.129^
 ||84.242.139.154^
 ||84.38.180.187^
 ||85.105.125.15^
@@ -182222,9 +182399,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||86.106.155.155^
 ||86.89.95.77^
 ||87.119.108.21^
-||87.121.99.79^
 ||87.197.160.196^
-||87.227.140.66^
 ||87.249.142.126^
 ||87.255.198.207^
 ||87.68.236.27^
@@ -182235,6 +182410,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||88.135.26.83^
 ||88.180.236.68^
 ||88.190.74.159^
+||88.198.239.156^
 ||88.248.194.163^
 ||88.28.218.163^
 ||88.86.246.233^
@@ -182251,6 +182427,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||89.28.58.97^
 ||89.35.233.220^
 ||9.160.165.218^
+||9.160.166.92^
 ||9.247.112.179^
 ||90.180.227.121^
 ||90.182.214.197^
@@ -182271,27 +182448,26 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||91.231.190.163^
 ||91.232.188.116^
 ||91.240.165.44^
+||91.244.112.102^
 ||91.92.188.72^
 ||91.92.35.215^
 ||91.92.82.180^
 ||92.118.39.62^
-||92.126.230.58^
 ||92.127.156.174^
 ||92.150.82.148^
 ||92.203.169.41^
-||92.253.237.180^
 ||92.43.24.71^
 ||93.105.205.92.host.secureserver.net^
+||93.118.112.68^
 ||93.126.1.30^
 ||93.182.76.169^
 ||93.182.77.20^
-||93.39.215.44^
 ||93.43.53.67^
 ||93.55.251.246^
 ||93.82.169.218^
 ||93.87.31.84^
 ||93.87.42.154^
-||94.130.15.91^
+||94.142.63.8^
 ||94.154.87.39^
 ||94.156.166.84^
 ||94.158.158.67^
@@ -182307,7 +182483,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||94.52.86.60^
 ||94.76.156.101^
 ||95.137.161.201^
-||95.137.197.249^
 ||95.154.194.17^
 ||95.155.201.65^
 ||95.155.243.196^
@@ -182315,7 +182490,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||95.170.116.28^
 ||95.170.119.100^
 ||95.230.215.65^
-||95.234.197.19^
 ||95.255.114.11^
 ||95.43.75.2^
 ||95.47.248.146^
@@ -182331,17 +182505,16 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||99.118.215.24^
 ||99.53.69.161^
 ||99194034-96-20180108171507.webstarterz.com^
-||a.asdwq8.top^
 ||abudhabiwinch.com^
 ||acc.jiangsujiaxue.com^
 ||acms.saleseos.com^
-||activation-gate.sbs^
 ||admin.byte.in.ua^
 ||admin.gestroom.it^
 ||adnanrahim.co^
 ||aftelecom.com.br^
 ||aidlifempowerment.com^
 ||aisizhushouaisl.oss-cn-hongkong.aliyuncs.com^
+||alarmline.com.br^
 ||alineeleuterio.com.br^
 ||allegro.wicreset.pl^
 ||allendostmen.com^
@@ -182390,7 +182563,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||boitim.oss-eu-west-2.aliyuncs.com^
 ||bonboncraft.com^
 ||book.rollingvideogames.com^
-||bookchins.com^
 ||boost-19.com^
 ||boramar.es^
 ||bratusferramentas.grupomoltz.com.br^
@@ -182434,11 +182606,13 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||class1004.dothome.co.kr^
 ||cliffg.me^
 ||clubdetiroelpicarcho.com^
+||cmcfd.cfd^
 ||cn.unionlever.com^
 ||compuserviceonline.com.br^
 ||continentalgroup.net.in^
 ||controliumbt.com^
 ||coolairesgroup.com^
+||coralpac.com^
 ||coreprotector.org^
 ||corzclient.cc^
 ||cpc188.day^
@@ -182476,7 +182650,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||dl.2345.com^
 ||dl.dzqzd.com^
 ||dl.natgo.cn^
-||dl.rmail.icu^
 ||dleoxp.tos-cn-beijing.volces.com^
 ||dlied6.bytes.tcdnos.com^
 ||dlied6.yz.tcdnos.com^
@@ -182485,7 +182658,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||donkeytourscroatia.com^
 ||down.fwqlt.com^
 ||down.pcclear.com^
-||down.qqfarmer.com.cn^
 ||down.ruanmei.com^
 ||down10d.zol.com.cn^
 ||downali.game.uc.cn^
@@ -182499,10 +182671,10 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||download.pdf00.cn^
 ||download.pdf00.com^
 ||download.tg1101.com^
+||download2.huduntech.com^
 ||draft-loop.com^
 ||dreamwatchevent.com^
 ||drgenov.com^
-||dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com^
 ||dubapkg.cmcmcdn.com^
 ||duelvalenza.it^
 ||dw7ibk87023bonus.top^
@@ -182520,7 +182692,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||f3i5-0g49bgn-3h95-1324992141.cos.ap-jakarta.myqcloud.com^
 ||fable-shine.com^
 ||fakers.co.jp^
-||falsetry.com^
 ||fb6390d5.infinityindians.pages.dev^
 ||fd.v2downf.shop^
 ||fd2.eu^
@@ -182528,6 +182699,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||feedweave14.com^
 ||fern46.com^
 ||file.blackint3.com^
+||file.uhsea.com^
 ||filerit.com^
 ||firmamentclient.com^
 ||firo.to^
@@ -182556,16 +182728,15 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||greenf.alexion.rs^
 ||groverudder12.com^
 ||growthpoint.co.tz^
+||haiwnagsapp.com^
 ||hana.by^
 ||hanasrmt.ca^
 ||haven-post.com^
 ||havenleaf3.com^
-||headtechnologies.xyz^
-||hgftuhfugefrkypkpadj.supabase.co^
 ||hhautoinvestment.co.tz^
 ||hhbs.hhu.edu.cn^
-||highon.top^
 ||higreens.co.in^
+||hitman-pro.ru^
 ||hitstation.nl^
 ||hll912-1484535448.cos.ap-hongkong.myqcloud.com^
 ||hnjgdl.geps.glodon.com^
@@ -182576,17 +182747,15 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||host-195-103-203-106.business.telecomitalia.it^
 ||host-95-230-215-65.business.telecomitalia.it^
 ||host-95-255-114-11.business.telecomitalia.it^
-||host.heck.id.vn^
 ||hotelembuguacu.blob.core.windows.net^
 ||hoteljune2026.blogspot.com^
 ||hotelsep.blogspot.com^
-||htdentshop.com^
+||hr-survey.ma^
 ||humaneanimalpartner.screenconnect.com^
 ||huzz-client.com^
 ||hzxcaq-github-io.pages.dev^
 ||icoffeecloud.com^
 ||ihmmkvkaiwnilneauhfn.supabase.co^
-||ilangademolition.co.za^
 ||imagefiles-backup.oss-ap-southeast-7.aliyuncs.com^
 ||impectorinternational.com^
 ||imperia243.com^
@@ -182621,9 +182790,9 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||lai-1451610695.cos.ap-guangzhou.myqcloud.com^
 ||landonirwin.com^
 ||lawfirm.paperbirdtech.com^
+||lcdark.online^
 ||leap-bronze.com^
 ||leindisncieamrocea-1341831283.cos.sa-saopaulo.myqcloud.com^
-||license-gateway.sbs^
 ||lightcord.net^
 ||lightcord.one^
 ||lindnerelektroanlagen.de^
@@ -182647,6 +182816,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||maple30.com^
 ||matthewsigmondv5.pages.dev^
 ||meadow-facet.com^
+||meadow-onyx.com^
 ||medises.co.kr^
 ||mersped.mycpanel.rs^
 ||metrics.gocloudmaps.com^
@@ -182658,11 +182828,12 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||mkconstructions.net^
 ||mm2027.oss-cn-hangzhou.aliyuncs.com^
 ||mmns.oss-me-east-1.aliyuncs.com^
-||mnurlogistics.az^
 ||mod-tool-ahk.pages.dev^
 ||mogimall.com^
 ||moniquejhingon.com^
 ||mparivahan-nxtgen10.org^
+||mparivahan.nextgenn.link^
+||mparivahannextgenm.org^
 ||mparivahannxtgen.org^
 ||mrsweaterltd.com^
 ||msoftdatastore.z22.web.core.windows.net^
@@ -182690,7 +182861,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||nzf.pages.dev^
 ||odinclient.com^
 ||odinclient.net^
-||ojang.pe.kr^
 ||okhan.net^
 ||oknoplastik.sk^
 ||old.bullydog.com^
@@ -182709,6 +182879,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||pardu.pages.dev^
 ||patricstoremegans2.com^
 ||pay.aqiu6.com^
+||pcupd.com^
 ||pentest-pages.six-two.dev^
 ||pfatrivandrum.org^
 ||pictureurl.com^
@@ -182719,6 +182890,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||post-49.com^
 ||postelnini.mk^
 ||preciosasjoyitas.com.mx^
+||press98.com^
 ||procuratio.nu^
 ||profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev^
 ||programandojuntos.us.tempcloudsite.com^
@@ -182766,8 +182938,9 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||rheddh.com^
 ||riderspin.com^
 ||robertrowe.com^
-||robrunexp.pro^
+||roblox-executor.net^
 ||romeopirlanta.com^
+||rominvestitor.com^
 ||romulti.me^
 ||royalindiancurryclub.com^
 ||runelight.net^
@@ -182791,7 +182964,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||sec.dashabi.in^
 ||sec.xiaojiji.nl^
 ||sec.xiaoshabi.nl^
-||securefileproof.date^
 ||semencepourlavie.org^
 ||seputartuban.com^
 ||server.toeicswt.co.kr^
@@ -182809,6 +182981,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||sk-comtel.com^
 ||skyblock-addons.com^
 ||skyblock-addons.org^
+||skyblockaddons.org^
 ||skyblocker.me^
 ||skyblocker.st^
 ||skyblockprofileviewer.com^
@@ -182823,12 +182996,14 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||softdl.360tpcdn.com^
 ||softdl2.360tpcdn.com^
 ||softdl4.360.cn^
+||somautomotivorj.com.br^
 ||soniamart.com^
 ||sooyun-hongkong.com.cn^
 ||sourcemirrors.org^
 ||src1.minibai.com^
 ||srsorvete.com.br^
 ||stacysublett.com^
+||star.zcnet.net^
 ||starcountry.net^
 ||static.3001.net^
 ||static.filecr.com^
@@ -182849,7 +183024,6 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||swiftfusion.tech^
 ||swiftonyx16.com^
 ||synergyconsulting.us^
-||syscore.sbs^
 ||tanscarattorneys.co.tz^
 ||tapestryoftruth.com^
 ||tartaklegnica.pl^
@@ -182867,20 +183041,18 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||tiwanlinm.duckdns.org^
 ||tk-1500200614.cos.ap-guangzhou.myqcloud.com^
 ||tmcksa.com^
-||tobecation.github.io^
 ||tools.bombay.st^
 ||toolshare.com.tr^
 ||toosilky.com^
 ||top8onlinegame.com^
+||tpp.om-stock.com^
 ||trail-99.com^
 ||transparenciacanaa.com.br^
 ||trek40.com^
-||tribot.co.uk^
 ||trtmyanmar.com^
 ||tweakz-dream-launcher.lovable.app^
 ||twitch.tj^
 ||twu-hwt.org^
-||ukrainian-queens.com^
 ||union.macoms.la^
 ||upaicdn.xinmei365.com^
 ||upchemicals.co.in^
